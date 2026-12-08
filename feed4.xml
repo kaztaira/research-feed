@@ -1,18 +1,418 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
-  <!-- Generated: 2026-12-08T05:07:22+0900 -->
+  <!-- Generated: 2026-12-09T05:35:51+0900 -->
   <channel>
     <title>AI/Disinformation Daily Report（新聞紙学的）</title>
     <description>AI・偽情報・ディスインフォメーションに関する日次リサーチレポート。主要海外メディアから重要ニュースを抽出・評価。</description>
     <link>https://kaztaira.wordpress.com</link>
     <language>ja</language>
-    <lastBuildDate>Tue, 08 Dec 2026 05:07:22 +0900</lastBuildDate>
-    <pubDate>Tue, 08 Dec 2026 05:07:22 +0900</pubDate>
+    <lastBuildDate>Wed, 09 Dec 2026 05:35:51 +0900</lastBuildDate>
+    <pubDate>Wed, 09 Dec 2026 05:35:51 +0900</pubDate>
     <generator>AI/Disinformation Research Agent</generator>
     <ttl>720</ttl>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <atom:link href="https://raw.githubusercontent.com/kaztaira/research-feed/main/feed4.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
+    <item>
+      <title>[★5] (12/09 03:31) Anthropic、Claude AIによる暗号解読の試みを禁止</title>
+      <link>https://kaztaira.github.io/research-feed/go/dcd8740c4fa4.html</link>
+      <guid isPermaLink="false">urn:research:20261208:dcd8740c4fa4</guid>
+      <source url="https://www.bloomberg.com/news/articles/2026-12-08/anthropic-bans-its-claude-ai-from-attempts-to-break-cryptography">Bloomberg Tech</source>
+      <dc:creator>Bloomberg Tech</dc:creator>
+      <description>&lt;p&gt;Anthropicは、急速に進化するAIが暗号を破る懸念を受け、Claudeモデルによる暗号解読作業を禁止する新たなサイバー安全策を発表した。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AI暗号解読の脅威に関する直近記事と直結、業界初の明示的ガードレール&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Bloomberg Tech / 2026-12-08 18:31:40&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 18:31:40 GMT</pubDate>
+      <category>重要度5</category>
+    </item>
+    <item>
+      <title>[★5] (12/09 04:45) Anthropic、広く使われる暗号の脆弱性研究へのClaude利用を禁止</title>
+      <link>https://kaztaira.github.io/research-feed/go/42d6fa384fc0.html</link>
+      <guid isPermaLink="false">urn:research:20261208:42d6fa384fc0</guid>
+      <source url="https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/">TechCrunch</source>
+      <dc:creator>TechCrunch</dc:creator>
+      <description>&lt;p&gt;Anthropicは、広く使われる暗号アルゴリズムを破る方法をClaudeユーザーが研究することを阻止するガードレールを導入した。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AI暗号解読脅威の実装的対応、安全保障・技術潮流に直結&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; TechCrunch / 2026-12-08 19:45:07&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 19:45:07 GMT</pubDate>
+      <category>重要度5</category>
+    </item>
+    <item>
+      <title>[★5] (12/09 02:47) 世界はAI安全性で「借り物の時間」、マイクロソフトが警告</title>
+      <link>https://kaztaira.github.io/research-feed/go/0bbe687ceb3e.html</link>
+      <guid isPermaLink="false">urn:research:20261208:0bbe687ceb3e</guid>
+      <source url="https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&amp;at_campaign=rss">BBC News Tech</source>
+      <dc:creator>BBC News Tech</dc:creator>
+      <description>&lt;p&gt;マイクロソフト社長ブラッド・スミス氏は、「真に壊滅的な何か」が起きるまで待つべきではないと述べ、AI安全対策の緊急性を訴えた。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 大手テック首脳のAI安全性警告、業界と政策両面に影響&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; BBC News Tech / 2026-12-08 17:47:05&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 17:47:05 GMT</pubDate>
+      <category>重要度5</category>
+    </item>
+    <item>
+      <title>[★5] (12/08 21:12) 中国、世界的AI安全枠組みを推進　米中協調には懐疑論も</title>
+      <link>https://kaztaira.github.io/research-feed/go/8b2e2c04086d.html</link>
+      <guid isPermaLink="false">urn:research:20261208:8b2e2c04086d</guid>
+      <source url="https://www.semafor.com/article/12/08/2026/beijing-backed-a-global-ai-safety-framework-but-analysts-remain-skeptical-of-collaboration-with-washington">Semafor</source>
+      <dc:creator>Semafor</dc:creator>
+      <description>&lt;p&gt;ホワイトハウスは中国を利するとしてAI規制に消極的だが、北京は国際的なAI安全枠組みの構築を推進している。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 米中AI覇権競争と国際ガバナンスの地政学的焦点&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Semafor / 2026-12-08 12:12:35&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 12:12:35 GMT</pubDate>
+      <category>重要度5</category>
+      <category>AI regulation</category>
+    </item>
+    <item>
+      <title>[★5] (12/08 20:00) 保健省が構築した偽情報対策システム、トランプ政権が解体</title>
+      <link>https://kaztaira.github.io/research-feed/go/76b0dc09f324.html</link>
+      <guid isPermaLink="false">urn:research:20261208:76b0dc09f324</guid>
+      <source url="https://www.propublica.org/article/health-misinformation-spread-cdc-hhs-trump">ProPublica</source>
+      <dc:creator>ProPublica</dc:creator>
+      <description>&lt;p&gt;米保健福祉省が健康分野の偽情報対策として構築したシステムが、トランプ政権によって解体されたとProPublicaが報じた。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 政府の偽情報対策の後退、公衆衛生と情報環境への深刻な影響&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; ProPublica / 2026-12-08 11:00:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 11:00:00 GMT</pubDate>
+      <category>重要度5</category>
+      <category>disinformation</category>
+    </item>
+    <item>
+      <title>[★5] (12/09 00:01) NYタイムズ、SpaceX AIを著作権侵害で提訴　GrokがNYT記事を無断学習</title>
+      <link>https://kaztaira.github.io/research-feed/go/04af65399c33.html</link>
+      <guid isPermaLink="false">urn:research:20261208:04af65399c33</guid>
+      <source url="https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/">TechCrunch</source>
+      <dc:creator>TechCrunch</dc:creator>
+      <description>&lt;p&gt;NYタイムズがSpaceXのAI部門をGrokの訓練に自社記事を無断使用したとして提訴。OpenAIなどに続く4件目の訴訟。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AI学習と報道著作権をめぐる重要判例となる訴訟で、メディア業界に重大影響&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; TechCrunch / 2026-12-08 15:01:22&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 15:01:22 GMT</pubDate>
+      <category>重要度5</category>
+    </item>
+    <item>
+      <title>[★5] (12/09 01:57) NSA、AI企業と連携　外国情報機関の脅威に対抗</title>
+      <link>https://kaztaira.github.io/research-feed/go/13dcbfea898b.html</link>
+      <guid isPermaLink="false">urn:research:20261208:13dcbfea898b</guid>
+      <source url="https://www.axios.com/2026/12/08/nsa-ai-companies-foreign-threats">Axios</source>
+      <dc:creator>Axios</dc:creator>
+      <description>&lt;p&gt;米国家安全保障局がAI研究所と連携し、モデル・研究・人材を狙う外国情報機関の脅威から防御すると表明。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 国家安全保障とAI産業の融合、国際関係・サイバー安保に直結する重要事案&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Axios / 2026-12-08 16:57:48&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 16:57:48 GMT</pubDate>
+      <category>重要度5</category>
+    </item>
+    <item>
+      <title>[★5] (12/09 03:36) Anthropic、暗号解読の新手法開発にClaude使用を禁止</title>
+      <link>https://kaztaira.github.io/research-feed/go/e28db4a69a15.html</link>
+      <guid isPermaLink="false">urn:research:20261208:e28db4a69a15</guid>
+      <source url="https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd1p4MDMydFNTcGt2WEZaWFA2OW9FbklWbEVHLVhWR0RBMEdVTTNFYktqZXZfbXF2QnA5MFJidUloYi1WQnR3dXVvSkdUaXdFYlJfZVhGRzNINm1RbWR5QXQ2MWRnUjFZLWZzZHZkcHZwWm5hWV9lbEE4dDdFWS0zdlRFclRwTVo3eG85dXdsWTdUUFljdWUtT0NRUjNuMENyTFAxanNhQVM1SW8?oc=5">Reuters</source>
+      <dc:creator>Reuters</dc:creator>
+      <description>&lt;p&gt;AnthropicがClaudeを暗号解読の新手法開発に使うことを禁止。AIによる暗号解読脅威の議論が加速。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; ブログ既出の「AI暗号解読」脅威論と直結、安全保障とAI倫理の核心課題&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Reuters / 2026-12-08 18:36:16&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 18:36:16 GMT</pubDate>
+      <category>重要度5</category>
+    </item>
+    <item>
+      <title>[★5] (12/08 06:19) マクラッチー、記者にAIツール使用を強制　拒否すれば懲戒処分</title>
+      <link>https://kaztaira.github.io/research-feed/go/38e62ae89e61.html</link>
+      <guid isPermaLink="false">urn:research:20261207:38e62ae89e61</guid>
+      <source url="https://www.poynter.org/reporting-editing/2026/mcclatchy-forces-journalists-use-ai-summaries/">Poynter</source>
+      <dc:creator>Poynter</dc:creator>
+      <description>&lt;p&gt;米地方紙大手マクラッチーがアイダホ・ワシントン州の記者にAIによる記事要約生成を強制、拒否すれば懲戒処分と警告。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; ジャーナリズム現場でAI利用強制が初の懲戒対象に、報道の質・労働倫理に重大影響&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Poynter / 2026-12-07 21:19:01&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
+      <pubDate>Mon, 07 Dec 2026 21:19:01 GMT</pubDate>
+      <category>重要度5</category>
+    </item>
+    <item>
+      <title>[★5] (12/08 22:50) 英首相バーナム氏とOpenAIのアルトマン氏、国際的なAI安全保障について協議</title>
+      <link>https://kaztaira.github.io/research-feed/go/68668de6623b.html</link>
+      <guid isPermaLink="false">urn:research:20261208:68668de6623b</guid>
+      <source url="https://www.reuters.com/business/uk-pm-burnham-openais-altman-discuss-international-ai-safeguards-2026-12-08/">Reuters</source>
+      <dc:creator>Reuters</dc:creator>
+      <description>&lt;p&gt;英首相とOpenAI CEOが国際的なAI規制の枠組みについて会談。AI安全保障の国際協調に向けた動き。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AI規制の国際的枠組みに関わる重要な政府間協議&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Reuters / 2026-12-08 13:50:54&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 13:50:54 GMT</pubDate>
+      <category>重要度5</category>
+      <category>AI regulation</category>
+    </item>
+    <item>
+      <title>[★5] (12/09 00:17) Nvidiaと中国の秘密取引、議会調査で浮上</title>
+      <link>https://kaztaira.github.io/research-feed/go/328779ef1716.html</link>
+      <guid isPermaLink="false">urn:research:20261208:328779ef1716</guid>
+      <source url="https://www.axios.com/2026/12/08/nvidia-china-mellanox-deepseek-jensen">Axios</source>
+      <dc:creator>Axios</dc:creator>
+      <description>&lt;p&gt;Nvidiaに対する議会調査で、長年謎だった数十億ドル規模の中国との取引が明らかに。DeepSeekとの関連も。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 米中技術対立とAIサプライチェーンに関わる安全保障問題&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Axios / 2026-12-08 15:17:47&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 15:17:47 GMT</pubDate>
+      <category>重要度5</category>
+    </item>
+    <item>
+      <title>[★5] (12/09 05:09) ニューヨーク・タイムズ、マスク氏のSpaceX AI部門を著作権侵害で提訴</title>
+      <link>https://kaztaira.github.io/research-feed/go/c5447627bafd.html</link>
+      <guid isPermaLink="false">urn:research:20261208:c5447627bafd</guid>
+      <source url="https://www.washingtonpost.com/business/2026/12/08/ny-times-sues-ai-unit-musks-spacex-over-alleged-copyright-violations/">Washington Post</source>
+      <dc:creator>Washington Post</dc:creator>
+      <description>&lt;p&gt;NYTがマスク氏率いるSpaceXのAI部門をAI学習データの著作権侵害で提訴。メディアとAI企業の対立が深刻化。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; メディア・AI著作権の重要訴訟、マスク氏関連で注目度大&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Washington Post / 2026-12-08 20:09:20&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 20:09:20 GMT</pubDate>
+      <category>重要度5</category>
+    </item>
+    <item>
+      <title>[★5] (12/09 04:08) ビットコイン下落幅縮小、Anthropicが暗号解読へのAI利用を制限</title>
+      <link>https://kaztaira.github.io/research-feed/go/6ffb53fb4f24.html</link>
+      <guid isPermaLink="false">urn:research:20261208:6ffb53fb4f24</guid>
+      <source url="https://www.bloomberg.com/news/articles/2026-12-08/bitcoin-pares-losses-on-anthropic-move-as-35-000-puts-draw-bids">Bloomberg Tech</source>
+      <dc:creator>Bloomberg Tech</dc:creator>
+      <description>&lt;p&gt;AnthropicがAIによる暗号解読利用の制限を発表。暗号通貨市場に影響、ブログの「AI暗号解読」記事と連動。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; ブログ既出「AI暗号解読」テーマと直結、安全保障に影響&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Bloomberg Tech / 2026-12-08 19:08:45&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 19:08:45 GMT</pubDate>
+      <category>重要度5</category>
+    </item>
+    <item>
+      <title>[★5] (12/08 19:50) ピューリサーチ調査: 米国人の15％がAIチャットボットからニュース取得、2025年の9％から増加</title>
+      <link>https://kaztaira.github.io/research-feed/go/1c3959caec78.html</link>
+      <guid isPermaLink="false">urn:research:20261208:1c3959caec78</guid>
+      <source url="https://mediagazer.com/261208/p6#a261208p6">Mediagazer</source>
+      <dc:creator>Mediagazer</dc:creator>
+      <description>&lt;p&gt;AIチャットボットをニュース源とする米国人が急増し15％に。ただし好みのニュース源とするのは1％のみ。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; メディア環境の構造変化を示す重要調査データ&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Mediagazer / 2026-12-08 10:50:01&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 10:50:01 GMT</pubDate>
+      <category>重要度5</category>
+    </item>
+    <item>
+      <title>[★5] (12/08 07:30) 英政府、16歳未満のソーシャルメディア利用を来年5月から禁止</title>
+      <link>https://kaztaira.github.io/research-feed/go/57bd8ab9806c.html</link>
+      <guid isPermaLink="false">urn:research:20261207:57bd8ab9806c</guid>
+      <source url="https://www.bbc.co.uk/news/articles/c6ly59eq830po">BBC News Tech</source>
+      <dc:creator>BBC News Tech</dc:creator>
+      <description>&lt;p&gt;YouTube、Facebook、Instagram等約200サービスが対象。年齢確認の仕組みが焦点に。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 若年層のSNS利用を巡る大規模な政策転換、市民社会への影響大&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; BBC News Tech / 2026-12-07 22:30:03&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
+      <pubDate>Mon, 07 Dec 2026 22:30:03 GMT</pubDate>
+      <category>重要度5</category>
+    </item>
+    <item>
+      <title>[★4] (12/07 14:06) トランプ政権、USAID解体の被害隠蔽に「偽情報」工作</title>
+      <link>https://kaztaira.github.io/research-feed/go/9f00fc27fe49.html</link>
+      <guid isPermaLink="false">urn:research:20261207:9f00fc27fe49</guid>
+      <source url="https://geneticliteracyproject.org/2026/12/07/fake-disinformation-how-the-trump-administration-is-trying-to-cover-up-the-damage-caused-by-its-gutting-of-usaid/">Genetic Literacy Project</source>
+      <dc:creator>Genetic Literacy Project</dc:creator>
+      <description>&lt;p&gt;トランプ政権がUSAID解体による被害を覆い隠すため、偽情報を使って情報操作していると指摘する記事。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 政権による偽情報利用、政府の説明責任に関わる重要事案&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Genetic Literacy Project / 2026-12-07 05:06:40&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
+      <pubDate>Mon, 07 Dec 2026 05:06:40 GMT</pubDate>
+      <category>重要度4</category>
+      <category>disinformation</category>
+    </item>
+    <item>
+      <title>[★4] (12/07 20:00) 性教育への世界的攻撃：殺害脅迫・偽情報・否定の実態</title>
+      <link>https://kaztaira.github.io/research-feed/go/45eda01bace1.html</link>
+      <guid isPermaLink="false">urn:research:20261207:45eda01bace1</guid>
+      <source url="https://www.theguardian.com/global-development/2026/dec/07/anti-sex-education-rights-attack-comprehensive-sexuality-education">The Guardian</source>
+      <dc:creator>The Guardian</dc:creator>
+      <description>&lt;p&gt;包括的性教育の権利を巡り、世界各地で殺害脅迫や偽情報キャンペーンが展開されている実態をGuardianが報告。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 偽情報が市民権・教育政策を脅かす国際的事例&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; The Guardian / 2026-12-07 11:00:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
+      <pubDate>Mon, 07 Dec 2026 11:00:00 GMT</pubDate>
+      <category>重要度4</category>
+      <category>disinformation</category>
+    </item>
+    <item>
+      <title>[★4] (12/07 11:33) 負傷議員事務所、豪州民に偽情報への警戒呼びかけ</title>
+      <link>https://kaztaira.github.io/research-feed/go/885686b411c9.html</link>
+      <guid isPermaLink="false">urn:research:20261207:885686b411c9</guid>
+      <source url="https://factcheck.afp.com/doc.afp.com.D9C94T3">AFP Fact Check</source>
+      <dc:creator>AFP Fact Check</dc:creator>
+      <description>&lt;p&gt;豪州で発生した議員襲撃事件に関連し、負傷した議員の事務所が偽情報の拡散に警戒するよう市民に呼びかけた。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 政治的暴力と偽情報の連関、民主主義への脅威&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; AFP Fact Check / 2026-12-07 02:33:28&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
+      <pubDate>Mon, 07 Dec 2026 02:33:28 GMT</pubDate>
+      <category>重要度4</category>
+      <category>disinformation</category>
+    </item>
+    <item>
+      <title>[★4] (12/09 00:56) 生乳関連の誤情報、TikTokとInstagramで蔓延　米研究が警鐘</title>
+      <link>https://kaztaira.github.io/research-feed/go/174b377ea291.html</link>
+      <guid isPermaLink="false">urn:research:20261208:174b377ea291</guid>
+      <source url="https://www.dairyreporter.com/Article/2026/12/08/raw-milk-misinformation-on-tiktok-and-instagram-raises-public-health-concerns-us-study-finds/">DairyReporter.com</source>
+      <dc:creator>DairyReporter.com</dc:creator>
+      <description>&lt;p&gt;TikTokとInstagramで生乳に関する誤情報が広く拡散しており、公衆衛生への懸念が高まっていると米研究が指摘。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; SNSプラットフォームでの健康偽情報の実証研究&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; DairyReporter.com / 2026-12-08 15:56:57&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 15:56:57 GMT</pubDate>
+      <category>重要度4</category>
+      <category>misinformation</category>
+    </item>
+    <item>
+      <title>[★4] (12/08 14:08) 米アラブ系コミュニティで健康偽情報が急増</title>
+      <link>https://kaztaira.github.io/research-feed/go/55b84c716c8b.html</link>
+      <guid isPermaLink="false">urn:research:20261208:55b84c716c8b</guid>
+      <source url="https://geneticliteracyproject.org/2026/12/08/health-disinformation-soaring-in-american-arab-communities/">Genetic Literacy Project</source>
+      <dc:creator>Genetic Literacy Project</dc:creator>
+      <description>&lt;p&gt;米国のアラブ系コミュニティで健康に関する偽情報が急速に広がっていると指摘する記事。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 特定コミュニティを標的とする健康偽情報の実態&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Genetic Literacy Project / 2026-12-08 05:08:09&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 05:08:09 GMT</pubDate>
+      <category>重要度4</category>
+      <category>disinformation</category>
+    </item>
+    <item>
+      <title>[★4] (12/09 02:14) 英政府、16歳未満のSNS利用禁止を「緊急ブレーキ」として5月施行</title>
+      <link>https://kaztaira.github.io/research-feed/go/3b082215c736.html</link>
+      <guid isPermaLink="false">urn:research:20261208:3b082215c736</guid>
+      <source url="https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&amp;at_campaign=rss">BBC News Tech</source>
+      <dc:creator>BBC News Tech</dc:creator>
+      <description>&lt;p&gt;英国が16歳未満のInstagram、TikTok、YouTube等利用禁止を2027年5月施行。オンライン上の子供被害防止策。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 若年層とSNSの関係に大きな政策転換、各国規制の先行事例となる可能性&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; BBC News Tech / 2026-12-08 17:14:28&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 17:14:28 GMT</pubDate>
+      <category>重要度4</category>
+    </item>
+    <item>
+      <title>[★4] (12/09 04:43) Nvidiaチップの中国密輸疑惑、新たな追及　中国人幹部が共謀</title>
+      <link>https://kaztaira.github.io/research-feed/go/8e5325495d01.html</link>
+      <guid isPermaLink="false">urn:research:20261208:8e5325495d01</guid>
+      <source url="https://www.bloomberg.com/news/videos/2026-12-08/bloomberg-tech-12-08-2026-video">Bloomberg Tech</source>
+      <dc:creator>Bloomberg Tech</dc:creator>
+      <description>&lt;p&gt;司法省がNvidiaチップをMegaspeed経由で中国に横流ししたとして中国人幹部らの共謀を指摘、輸出規制の実効性問われる。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 米中AIチップ輸出規制の抜け穴問題、技術覇権と国際関係に直結&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Bloomberg Tech / 2026-12-08 19:43:53&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 19:43:53 GMT</pubDate>
+      <category>重要度4</category>
+      <category>AI regulation</category>
+    </item>
+    <item>
+      <title>[★4] (12/09 04:22) 共和党のハバナ症候群報告書　CIAが研究操作、被害者を嘲笑</title>
+      <link>https://kaztaira.github.io/research-feed/go/1bcc2cc13fb5.html</link>
+      <guid isPermaLink="false">urn:research:20261208:1bcc2cc13fb5</guid>
+      <source url="https://www.axios.com/2026/12/08/havana-syndrome-cia-cover-up-house-gop-report">Axios</source>
+      <dc:creator>Axios</dc:creator>
+      <description>&lt;p&gt;下院共和党の調査報告で、CIAがハバナ症候群研究を操作し医師に診断変更を圧迫、被害者を嘲弄していたと指摘。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 米情報機関の隠蔽疑惑、安全保障と陰謀論の境界をめぐる論争的事案&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Axios / 2026-12-08 19:22:30&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 19:22:30 GMT</pubDate>
+      <category>重要度4</category>
+    </item>
+    <item>
+      <title>[★4] (12/08 03:26) Nvidia・Microsoft・OpenAI連携　AIエージェント相互接続イニシアチブ</title>
+      <link>https://kaztaira.github.io/research-feed/go/3fc348dc26e5.html</link>
+      <guid isPermaLink="false">urn:research:20261207:3fc348dc26e5</guid>
+      <source url="https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect">The Verge AI</source>
+      <dc:creator>The Verge AI</dc:creator>
+      <description>&lt;p&gt;Nvidia、Microsoft、OpenAI、Notionが参加するAIエージェントのプラットフォーム間相互接続イニシアチブを発表。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 巨大AI企業連合によるエージェント標準化、業界構造を規定する動き&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; The Verge AI / 2026-12-07 18:26:12&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
+      <pubDate>Mon, 07 Dec 2026 18:26:12 GMT</pubDate>
+      <category>重要度4</category>
+      <category>platform accountability</category>
+    </item>
+    <item>
+      <title>[★4] (12/08 20:35) NYT、SpaceXのGrok著作権侵害で提訴　マスク氏AI部門の無断学習</title>
+      <link>https://kaztaira.github.io/research-feed/go/4200d939acec.html</link>
+      <guid isPermaLink="false">urn:research:20261208:4200d939acec</guid>
+      <source url="https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright">The Verge AI</source>
+      <dc:creator>The Verge AI</dc:creator>
+      <description>&lt;p&gt;NYタイムズがSpaceX（マスク氏）を相手取り、Grokチャットボット訓練に自社記事を違法使用したとしてSFで提訴。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; マスク氏のAI事業への司法リスク、報道業界との対立構図が明確化&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; The Verge AI / 2026-12-08 11:35:34&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 11:35:34 GMT</pubDate>
+      <category>重要度4</category>
+    </item>
+    <item>
+      <title>[★4] (12/08 15:50) NYT、SpaceXSI（SpaceXのAI部門）を提訴　Grok開発での無断利用</title>
+      <link>https://kaztaira.github.io/research-feed/go/1158b99a1a09.html</link>
+      <guid isPermaLink="false">urn:research:20261208:1158b99a1a09</guid>
+      <source url="https://mediagazer.com/261208/p2#a261208p2">Mediagazer</source>
+      <dc:creator>Mediagazer</dc:creator>
+      <description>&lt;p&gt;NYタイムズがSpaceXSIを相手取り、Grok駆動の生成AI開発・運用に自社記事を無断使用したとして提訴。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; メディア業界のAI著作権訴訟連鎖、報道産業全体の攻防の最新展開&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Mediagazer / 2026-12-08 06:50:01&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 06:50:01 GMT</pubDate>
+      <category>重要度4</category>
+    </item>
+    <item>
+      <title>[★4] (12/08 19:54) ニューヨーク・タイムズ、マスク氏のSpaceXSIをAI学習の著作権侵害で提訴</title>
+      <link>https://kaztaira.github.io/research-feed/go/d5ed12479066.html</link>
+      <guid isPermaLink="false">urn:research:20261208:d5ed12479066</guid>
+      <source url="https://www.reuters.com/world/new-york-times-sues-musks-spacexsi-copyright-infringement-over-ai-training-2026-12-08/">Reuters</source>
+      <dc:creator>Reuters</dc:creator>
+      <description>&lt;p&gt;NYTがSpaceX AI部門に対する著作権侵害訴訟を提起。マスク氏のAI事業への司法的圧力。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AI学習データの著作権問題を巡る重要訴訟（Washington Post記事と重複）&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Reuters / 2026-12-08 10:54:54&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 10:54:54 GMT</pubDate>
+      <category>重要度4</category>
+    </item>
+    <item>
+      <title>[★4] (12/09 05:00) 核軍縮ノーベル賞受賞者、「AI企業はマンハッタン計画の過ちを繰り返している」</title>
+      <link>https://kaztaira.github.io/research-feed/go/e3859f41f82b.html</link>
+      <guid isPermaLink="false">urn:research:20261208:e3859f41f82b</guid>
+      <source url="https://www.404media.co/nuclear-disarmament-nobel-laureate-says-ai-companies-are-repeating-the-mistakes-of-the-manhattan-project/">404 Media</source>
+      <dc:creator>404 Media</dc:creator>
+      <description>&lt;p&gt;ヘルファンド博士が、AI開発を核兵器開発と同じ過ちと警告。安全性軽視の姿勢に警鐘。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AI安全性を巡る論争、著名科学者による警告&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; 404 Media / 2026-12-08 20:00:32&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 20:00:32 GMT</pubDate>
+      <category>重要度4</category>
+    </item>
+    <item>
+      <title>[★4] (12/08 18:59) 英16歳未満SNS禁止に関する7つの重要な疑問</title>
+      <link>https://kaztaira.github.io/research-feed/go/0b0cb9f99322.html</link>
+      <guid isPermaLink="false">urn:research:20261208:0b0cb9f99322</guid>
+      <source url="https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo">BBC News Tech</source>
+      <dc:creator>BBC News Tech</dc:creator>
+      <description>&lt;p&gt;SNS禁止の開始時期、対象、年齢確認方法等を解説。制度設計の課題を提起。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 英SNS禁止策の実装課題を詳細解説、ブログテーマと関連性高&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; BBC News Tech / 2026-12-08 09:59:39&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 09:59:39 GMT</pubDate>
+      <category>重要度4</category>
+    </item>
+    <item>
+      <title>[★4] (12/08 19:01) ホワイトハウス、民間企業にサイバー情報共有を要請</title>
+      <link>https://kaztaira.github.io/research-feed/go/41391baf70cc.html</link>
+      <guid isPermaLink="false">urn:research:20261208:41391baf70cc</guid>
+      <source url="https://www.semafor.com/article/12/08/2026/white-house-urges-private-sector-to-share-cyber-info">Semafor</source>
+      <dc:creator>Semafor</dc:creator>
+      <description>&lt;p&gt;連邦機関に対し民間とのサイバーセキュリティ情報共有を促す覚書。AIエージェント攻撃への対応強化。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AIエージェント攻撃の潮流に対する政府対応、ブログ既出テーマと連動&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Semafor / 2026-12-08 10:01:31&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 10:01:31 GMT</pubDate>
+      <category>重要度4</category>
+    </item>
     <item>
       <title>[★5] (12/08 04:44) AIの進歩が新たな暗号化への懸念を提起</title>
       <link>https://kaztaira.github.io/research-feed/go/1aa483a0da00.html</link>
@@ -2832,409 +3232,6 @@
 &lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Poynter / 2026-11-30 12:30:03&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
       <pubDate>Mon, 30 Nov 2026 12:30:03 GMT</pubDate>
-      <category>重要度4</category>
-    </item>
-    <item>
-      <title>[★5] (12/01 00:09) Anthropic・OpenAIのCEO、先進AIシステムへの規制を呼びかけ</title>
-      <link>https://kaztaira.github.io/research-feed/go/8bdf0297491b.html</link>
-      <guid isPermaLink="false">urn:research:20261130:8bdf0297491b</guid>
-      <source url="https://www.bloomberg.com/news/articles/2026-11-30/anthropic-delays-new-model-urges-rules-to-slow-ai-development">Bloomberg Tech</source>
-      <dc:creator>Bloomberg Tech</dc:creator>
-      <description>&lt;p&gt;AnthropicとOpenAIのトップ経営者が、法制度と業界に対しAI開発の抑制を再び呼びかけ、技術のリスクを警告。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AI業界トップの規制呼びかけは市民社会・業界全体に大きな影響。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Bloomberg Tech / 2026-11-30 15:09:19&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
-      <pubDate>Mon, 30 Nov 2026 15:09:19 GMT</pubDate>
-      <category>重要度5</category>
-      <category>AI regulation</category>
-    </item>
-    <item>
-      <title>[★5] (12/01 00:59) Anthropic、次期AIモデルを延期　Amodeiがフロンティア抑制法を要求するも批判も</title>
-      <link>https://kaztaira.github.io/research-feed/go/ca4c7e16ac51.html</link>
-      <guid isPermaLink="false">urn:research:20261130:ca4c7e16ac51</guid>
-      <source url="https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/">TechCrunch</source>
-      <dc:creator>TechCrunch</dc:creator>
-      <description>&lt;p&gt;Anthropicが次モデルの事前学習を6週間延期したが、ロビー活動や漏洩した法案草案は別の実態を示すと批判的な声も。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AI安全性規制の表と裏、批判的視点を含み論争を呼ぶ内容。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; TechCrunch / 2026-11-30 15:59:45&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
-      <pubDate>Mon, 30 Nov 2026 15:59:45 GMT</pubDate>
-      <category>重要度5</category>
-      <category>AI regulation</category>
-    </item>
-    <item>
-      <title>[★5] (12/01 00:10) AnthropicのCEO、AIにブレーキをかけるよう依然呼びかけ</title>
-      <link>https://kaztaira.github.io/research-feed/go/a4cd0f2243cd.html</link>
-      <guid isPermaLink="false">urn:research:20261130:a4cd0f2243cd</guid>
-      <source url="https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown">The Verge AI</source>
-      <dc:creator>The Verge AI</dc:creator>
-      <description>&lt;p&gt;Dario Amodei氏が長文投稿でAI開発減速を再度主張する一方、同社は新たなフロンティアモデルをリリースし続ける矛盾も指摘。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AI業界の二面性を鋭く問う、メディア環境・業界への影響大。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; The Verge AI / 2026-11-30 15:10:04&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
-      <pubDate>Mon, 30 Nov 2026 15:10:04 GMT</pubDate>
-      <category>重要度5</category>
-    </item>
-    <item>
-      <title>[★5] (12/01 02:25) Amodei氏、AIが自身を改良することに「スピードリミット」を課す計画</title>
-      <link>https://kaztaira.github.io/research-feed/go/af8f2e934cd3.html</link>
-      <guid isPermaLink="false">urn:research:20261130:af8f2e934cd3</guid>
-      <source url="https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/">Reuters</source>
-      <dc:creator>Reuters</dc:creator>
-      <description>&lt;p&gt;AnthropicのAmodei CEOが、フロンティアAIを用いて次世代AIを改良する前に待機期間を設ける計画を発表。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AI自己改良の自己制限は技術潮流とガバナンスに決定的影響。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Reuters / 2026-11-30 17:25:04&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
-      <pubDate>Mon, 30 Nov 2026 17:25:04 GMT</pubDate>
-      <category>重要度5</category>
-    </item>
-    <item>
-      <title>[★5] (12/01 00:18) Amodei氏、Burnham英首相のグローバルAI安全合意推進を支持</title>
-      <link>https://kaztaira.github.io/research-feed/go/5dc6338ea809.html</link>
-      <guid isPermaLink="false">urn:research:20261130:5dc6338ea809</guid>
-      <source url="https://www.bloomberg.com/news/articles/2026-11-30/burnham-seeks-urgent-global-guardrails-on-ai-after-cyber-attack">Bloomberg Tech</source>
-      <dc:creator>Bloomberg Tech</dc:creator>
-      <description>&lt;p&gt;Anthropic CEOのAmodei氏が、英Burnham首相のAIにグローバルなガードレールを設ける呼びかけを支持。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 国際的AIガバナンス合意の動き、安全保障への影響大。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Bloomberg Tech / 2026-11-30 15:18:46&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
-      <pubDate>Mon, 30 Nov 2026 15:18:46 GMT</pubDate>
-      <category>重要度5</category>
-    </item>
-    <item>
-      <title>[★5] (12/01 00:32) Anthropic、安全性懸念で新AIモデルの事前学習を延期、CEOアモデイ氏はAI規制を要求</title>
-      <link>https://kaztaira.github.io/research-feed/go/f51da9da0633.html</link>
-      <guid isPermaLink="false">urn:research:20261130:f51da9da0633</guid>
-      <source url="https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html">CNBC</source>
-      <dc:creator>CNBC</dc:creator>
-      <description>&lt;p&gt;Anthropicが安全性・セキュリティ懸念から新AIモデルの事前学習を1月まで延期。アモデイCEOはAI規制強化を求めた。株価はIPO以来初めて100ドル超え。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AI大手の安全性優先の判断と規制要求で業界全体に大きな影響&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; CNBC / 2026-11-30 15:32:21&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
-      <pubDate>Mon, 30 Nov 2026 15:32:21 GMT</pubDate>
-      <category>重要度5</category>
-      <category>AI regulation</category>
-    </item>
-    <item>
-      <title>[★5] (11/30 07:48) AI数学・サイバー能力の進展で暗号解読の脅威高まる</title>
-      <link>https://kaztaira.github.io/research-feed/go/12eb876f3773.html</link>
-      <guid isPermaLink="false">urn:research:20261129:12eb876f3773</guid>
-      <source url="https://www.semafor.com/article/11/29/2026/ai-math-cyber-progress-raises-encryption-fears">Semafor</source>
-      <dc:creator>Semafor</dc:creator>
-      <description>&lt;p&gt;AIの数学・サイバー能力の進歩により、デジタル経済を支える暗号システムが崩壊する可能性があると専門家が警告。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 既報の暗号解読脅威の続報、安全保障・市民社会に直結&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Semafor / 2026-11-29 22:48:58&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
-      <pubDate>Sun, 29 Nov 2026 22:48:58 GMT</pubDate>
-      <category>重要度5</category>
-    </item>
-    <item>
-      <title>[★5] (11/30 23:17) カレッジボード、AIサイバー攻撃の可能性を調査、SATや財政援助ポータルが影響</title>
-      <link>https://kaztaira.github.io/research-feed/go/2facc1d293b9.html</link>
-      <guid isPermaLink="false">urn:research:20261130:2facc1d293b9</guid>
-      <source url="https://www.axios.com/2026/11/30/college-board-possible-cyberattack-ai">Axios</source>
-      <dc:creator>Axios</dc:creator>
-      <description>&lt;p&gt;SATを運営する非営利団体カレッジボードがAI利用のサイバー侵害の可能性を報告、財政援助ポータルを一時停止。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AIエージェント攻撃の事例として教育分野への影響大&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Axios / 2026-11-30 14:17:11&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
-      <pubDate>Mon, 30 Nov 2026 14:17:11 GMT</pubDate>
-      <category>重要度5</category>
-    </item>
-    <item>
-      <title>[★5] (12/01 01:40) Apple、Siri AI回答で記事使用に応じて出版社に支払いへ</title>
-      <link>https://kaztaira.github.io/research-feed/go/186092074884.html</link>
-      <guid isPermaLink="false">urn:research:20261130:186092074884</guid>
-      <source url="https://mediagazer.com/261130/p14#a261130p14">The Information / Mediagazer</source>
-      <dc:creator>The Information / Mediagazer</dc:creator>
-      <description>&lt;p&gt;Appleは出版社との契約の一環として、Siri AI回答で使用されたコンテンツ量に応じて、プールされた資金から支払う方針。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AIとメディアの関係を再定義する画期的なビジネスモデル&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; The Information / Mediagazer / 2026-11-30 16:40:00&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
-      <pubDate>Mon, 30 Nov 2026 16:40:00 GMT</pubDate>
-      <category>重要度5</category>
-    </item>
-    <item>
-      <title>[★5] (11/30 23:50) Apple、AP・BBC・CNN・Guardian・WaPoなどとSiri AI回答で提携、出典リンク付き</title>
-      <link>https://kaztaira.github.io/research-feed/go/f7a6680553c1.html</link>
-      <guid isPermaLink="false">urn:research:20261130:f7a6680553c1</guid>
-      <source url="https://mediagazer.com/261130/p11#a261130p11">Apple / Mediagazer</source>
-      <dc:creator>Apple / Mediagazer</dc:creator>
-      <description>&lt;p&gt;AppleがAP、BBC、CNN、Guardian、WaPo、Condé等の大手メディアと提携し、Siri AI回答に出典明記付きで記事を統合する。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AI時代のニュース引用問題への大手による解決策の提示&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Apple / Mediagazer / 2026-11-30 14:50:01&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
-      <pubDate>Mon, 30 Nov 2026 14:50:01 GMT</pubDate>
-      <category>重要度5</category>
-    </item>
-    <item>
-      <title>[★4] (11/30 15:05) AI主導の偽情報に対抗するため、カタールがメディア態勢を強化</title>
-      <link>https://kaztaira.github.io/research-feed/go/d2331623d07d.html</link>
-      <guid isPermaLink="false">urn:research:20261130:d2331623d07d</guid>
-      <source url="https://thepeninsulaqatar.com/article/30/11/2026/qatar-strengthens-media-readiness-to-counter-ai-driven-disinformation">The Peninsula Qatar</source>
-      <dc:creator>The Peninsula Qatar</dc:creator>
-      <description>&lt;p&gt;カタールがAI駆動の偽情報に対抗するため、メディア機関の即応態勢を強化。中東における情報戦対策の一環。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 国家レベルでのAI偽情報対策の具体例、メディア環境に影響&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; The Peninsula Qatar / 2026-11-30 06:05:41&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
-      <pubDate>Mon, 30 Nov 2026 06:05:41 GMT</pubDate>
-      <category>重要度4</category>
-      <category>disinformation</category>
-    </item>
-    <item>
-      <title>[★4] (12/01 03:00) 2027年選挙に向け、ナイジェリア閣僚がAI駆動の偽情報対策で機関間連携を要請</title>
-      <link>https://kaztaira.github.io/research-feed/go/028eab7cc204.html</link>
-      <guid isPermaLink="false">urn:research:20261130:028eab7cc204</guid>
-      <source url="https://nannews.ng/disinformation/">News Agency of Nigeria</source>
-      <dc:creator>News Agency of Nigeria</dc:creator>
-      <description>&lt;p&gt;2027年選挙を控え、ナイジェリア閣僚がAI駆動偽情報への機関横断的対策を呼びかけ。選挙影響への懸念。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AI偽情報と選挙民主主義の交差点、政策対応の動き&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; News Agency of Nigeria / 2026-11-30 18:00:41&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
-      <pubDate>Mon, 30 Nov 2026 18:00:41 GMT</pubDate>
-      <category>重要度4</category>
-      <category>disinformation</category>
-    </item>
-    <item>
-      <title>[★4] (11/30 20:05) エジプト政府、AIとデジタル偽情報の危険性について市民に警告</title>
-      <link>https://kaztaira.github.io/research-feed/go/d269796ab121.html</link>
-      <guid isPermaLink="false">urn:research:20261130:d269796ab121</guid>
-      <source url="https://itweb.africa/article/egypt-warns-citizens-about-dangers-of-ai-digital-disinformation/KzQenvjy1ngqZd2r">ITWeb Africa</source>
-      <dc:creator>ITWeb Africa</dc:creator>
-      <description>&lt;p&gt;エジプト当局が国民に対し、AIとデジタル偽情報の脅威について公式に警告を発出。中東・アフリカの対応事例。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 国家による市民向けAIリテラシー警告、国際的な傾向&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; ITWeb Africa / 2026-11-30 11:05:10&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
-      <pubDate>Mon, 30 Nov 2026 11:05:10 GMT</pubDate>
-      <category>重要度4</category>
-      <category>disinformation</category>
-    </item>
-    <item>
-      <title>[★4] (12/01 01:00) フィリピン国軍、中国発の偽情報への警戒を呼びかけ</title>
-      <link>https://kaztaira.github.io/research-feed/go/f0ac0ac013dc.html</link>
-      <guid isPermaLink="false">urn:research:20261130:f0ac0ac013dc</guid>
-      <source url="https://www.philstar.com/headlines/2026/12/01/2573783/afp-urges-vigilance-vs-disinformation-china">Philstar.com</source>
-      <dc:creator>Philstar.com</dc:creator>
-      <description>&lt;p&gt;フィリピン国軍（AFP）が中国発の偽情報工作への警戒を国民に呼びかけ。南シナ海問題を背景とした情報戦。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 国際関係・安全保障に直結、中国の情報工作への対応&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Philstar.com / 2026-11-30 16:00:00&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
-      <pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
-      <category>重要度4</category>
-      <category>disinformation</category>
-    </item>
-    <item>
-      <title>[★4] (11/30 22:44) AIから偽情報まで、英国教育カリキュラムの「一世代に一度」の大改革</title>
-      <link>https://kaztaira.github.io/research-feed/go/02c4c7d00430.html</link>
-      <guid isPermaLink="false">urn:research:20261130:02c4c7d00430</guid>
-      <source url="https://www.itv.com/watch/news/from-ai-to-misinformation-education-curriculums-once-in-a-generation-overhaul/ww0bts4">ITVX</source>
-      <dc:creator>ITVX</dc:creator>
-      <description>&lt;p&gt;英国教育カリキュラムがAIと偽情報対応を柱に大改革。次世代の情報リテラシー教育の方向性を示す。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 教育制度改革による長期的な市民社会への影響&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; ITVX / 2026-11-30 13:44:00&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
-      <pubDate>Mon, 30 Nov 2026 13:44:00 GMT</pubDate>
-      <category>重要度4</category>
-      <category>disinformation</category>
-    </item>
-    <item>
-      <title>[★4] (12/01 00:04) AnthropicのCEO、エッセイで訓練延期を明かしAIガードレールを要求</title>
-      <link>https://kaztaira.github.io/research-feed/go/6bb2a2da376e.html</link>
-      <guid isPermaLink="false">urn:research:20261130:6bb2a2da376e</guid>
-      <source url="https://www.axios.com/2026/11/30/amodei-new-essay-pacing-ai-delay">Axios</source>
-      <dc:creator>Axios</dc:creator>
-      <description>&lt;p&gt;Dario Amodei氏がエッセイで、安全性改善のため次期モデルの事前学習を自主的に延期したと明言。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AI業界の自主規制の動き、政策論議の中核。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Axios / 2026-11-30 15:04:31&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
-      <pubDate>Mon, 30 Nov 2026 15:04:31 GMT</pubDate>
-      <category>重要度4</category>
-    </item>
-    <item>
-      <title>[★4] (12/01 04:03) AnthropicのAmodei CEO、連邦レベルのAI規制を要求</title>
-      <link>https://kaztaira.github.io/research-feed/go/9bdbae0f6eb2.html</link>
-      <guid isPermaLink="false">urn:research:20261130:9bdbae0f6eb2</guid>
-      <source url="https://www.bloomberg.com/news/videos/2026-11-30/anthropic-ceo-amodei-calls-for-federal-ai-regulation-video">Bloomberg Tech</source>
-      <dc:creator>Bloomberg Tech</dc:creator>
-      <description>&lt;p&gt;Amodei氏が米ワシントンにフロンティアAIへの新たなガードレール導入を促し、安全強化のため訓練を少なくとも6週間延期したと言及。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 連邦規制要求は米AI政策の潮流変化を示す。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Bloomberg Tech / 2026-11-30 19:03:30&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
-      <pubDate>Mon, 30 Nov 2026 19:03:30 GMT</pubDate>
-      <category>重要度4</category>
-      <category>AI regulation</category>
-    </item>
-    <item>
-      <title>[★4] (11/30 18:51) OpenAI、インド裁判所に「著作権法は海外AI学習に及ばない」と判決を要請</title>
-      <link>https://kaztaira.github.io/research-feed/go/b688ec9a214b.html</link>
-      <guid isPermaLink="false">urn:research:20261130:b688ec9a214b</guid>
-      <source url="https://www.reuters.com/world/openai-asks-indian-court-rule-copyright-law-cannot-cover-overseas-ai-training-2026-11-30/">Reuters</source>
-      <dc:creator>Reuters</dc:creator>
-      <description>&lt;p&gt;OpenAIがインドの裁判所に対し、著作権法は海外で行うAI学習には適用されないとの判決を求めた。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 国際的AI著作権紛争、メディア環境への影響大。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Reuters / 2026-11-30 09:51:51&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
-      <pubDate>Mon, 30 Nov 2026 09:51:51 GMT</pubDate>
-      <category>重要度4</category>
-    </item>
-    <item>
-      <title>[★4] (12/01 00:15) Apple、Siri AI応答改善のため複数の報道機関とライセンス契約</title>
-      <link>https://kaztaira.github.io/research-feed/go/ff97323b4065.html</link>
-      <guid isPermaLink="false">urn:research:20261130:ff97323b4065</guid>
-      <source url="https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc">The Verge AI</source>
-      <dc:creator>The Verge AI</dc:creator>
-      <description>&lt;p&gt;AppleもMeta・Anthropic・OpenAIに続き、報道機関と「商業提携」を発表、Siri AIの応答能力を強化。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AI・報道機関の関係性再構築、メディア環境に重要。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; The Verge AI / 2026-11-30 15:15:41&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
-      <pubDate>Mon, 30 Nov 2026 15:15:41 GMT</pubDate>
-      <category>重要度4</category>
-    </item>
-    <item>
-      <title>[★4] (12/01 00:05) Apple、Siri AIを強化すべく報道機関と契約締結</title>
-      <link>https://kaztaira.github.io/research-feed/go/090b7bccd051.html</link>
-      <guid isPermaLink="false">urn:research:20261130:090b7bccd051</guid>
-      <source url="https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/">TechCrunch</source>
-      <dc:creator>TechCrunch</dc:creator>
-      <description>&lt;p&gt;他のAI企業がニュースコンテンツ利用で訴訟に直面する中、Appleは大手メディアや地元メディアとの提携を結ぶ戦略。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AIと報道機関の協力モデル、業界の標準形成に影響。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; TechCrunch / 2026-11-30 15:05:53&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
-      <pubDate>Mon, 30 Nov 2026 15:05:53 GMT</pubDate>
-      <category>重要度4</category>
-    </item>
-    <item>
-      <title>[★4] (12/01 04:14) OpenAI、企業秘密窃取でAppleを反訴</title>
-      <link>https://kaztaira.github.io/research-feed/go/0927d120ba82.html</link>
-      <guid isPermaLink="false">urn:research:20261130:0927d120ba82</guid>
-      <source url="https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit">The Verge AI</source>
-      <dc:creator>The Verge AI</dc:creator>
-      <description>&lt;p&gt;OpenAIが元社員を通じてAppleが機密情報を盗んだとして反訴。数ヶ月前のApple提訴への対抗措置。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 巨大テック間のAI訴訟、業界勢力図に影響。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; The Verge AI / 2026-11-30 19:14:07&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
-      <pubDate>Mon, 30 Nov 2026 19:14:07 GMT</pubDate>
-      <category>重要度4</category>
-    </item>
-    <item>
-      <title>[★4] (12/01 04:10) Nvidia、Huang CEO議会出席に備えセキュリティ強化</title>
-      <link>https://kaztaira.github.io/research-feed/go/5b8cb901252d.html</link>
-      <guid isPermaLink="false">urn:research:20261130:5b8cb901252d</guid>
-      <source url="https://www.bloomberg.com/news/videos/2026-11-30/bloomberg-tech-11-30-2026-video">Bloomberg Tech</source>
-      <dc:creator>Bloomberg Tech</dc:creator>
-      <description>&lt;p&gt;Nvidiaが輸出管理・国家安全保障コンプライアンスを刷新、Huang氏の議会証言を控えた体制整備。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AIチップ輸出と国家安全保障、地政学的重要性高い。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Bloomberg Tech / 2026-11-30 19:10:46&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
-      <pubDate>Mon, 30 Nov 2026 19:10:46 GMT</pubDate>
-      <category>重要度4</category>
-    </item>
-    <item>
-      <title>[★4] (12/01 04:36) Apple、Siri AI回答でニュース掲載するため出版社に対価支払いへ</title>
-      <link>https://kaztaira.github.io/research-feed/go/71b7497e2d37.html</link>
-      <guid isPermaLink="false">urn:research:20261130:71b7497e2d37</guid>
-      <source url="https://www.niemanlab.org/2026/11/apple-will-pay-publishers-to-feature-news-in-siri-ai-answers/">Nieman Lab</source>
-      <dc:creator>Nieman Lab</dc:creator>
-      <description>&lt;p&gt;AppleはSiriのAI回答をより適時・正確にするため、出版社に対価を支払い始めると発表。パートナーシップ内容を公表。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; ジャーナリズム業界のAI対応モデルとして重要&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Nieman Lab / 2026-11-30 19:36:23&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
-      <pubDate>Mon, 30 Nov 2026 19:36:23 GMT</pubDate>
-      <category>重要度4</category>
-    </item>
-    <item>
-      <title>[★4] (12/01 04:18) 医療ユニコーンAssort Health、数か月で2度目のセキュリティ侵害</title>
-      <link>https://kaztaira.github.io/research-feed/go/3f2451f065a3.html</link>
-      <guid isPermaLink="false">urn:research:20261130:3f2451f065a3</guid>
-      <source url="https://www.bloomberg.com/news/articles/2026-11-30/healthcare-unicorn-faces-second-security-incident-in-months">Bloomberg Tech</source>
-      <dc:creator>Bloomberg Tech</dc:creator>
-      <description>&lt;p&gt;医療AIプラットフォームのAssort Healthが11月9日に侵害を受け、数か月で2度目のセキュリティ事案となった。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 医療AIの脆弱性露呈、市民生活に直結する影響&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Bloomberg Tech / 2026-11-30 19:18:13&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
-      <pubDate>Mon, 30 Nov 2026 19:18:13 GMT</pubDate>
-      <category>重要度4</category>
-      <category>platform accountability</category>
-    </item>
-    <item>
-      <title>[★4] (11/30 07:42) ファーウェイのBlackwellチップが上海データセンターで発見、Nvidia黄CEO議会証言へ</title>
-      <link>https://kaztaira.github.io/research-feed/go/cff75a84057b.html</link>
-      <guid isPermaLink="false">urn:research:20261129:cff75a84057b</guid>
-      <source url="https://www.semafor.com/article/11/29/2026/huang-to-testify-before-congress-amid-mounting-scrutiny">Semafor</source>
-      <dc:creator>Semafor</dc:creator>
-      <description>&lt;p&gt;輸出規制対象のNvidia Blackwellチップが上海のデータセンターで発見され、黄CEOの議会証言を控え監視が強化。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 米中技術対立と輸出規制違反疑惑、安全保障問題&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Semafor / 2026-11-29 22:42:32&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
-      <pubDate>Sun, 29 Nov 2026 22:42:32 GMT</pubDate>
-      <category>重要度4</category>
-      <category>AI regulation</category>
-    </item>
-    <item>
-      <title>[★4] (11/30 19:15) Nvidia黄CEO、議会証言で輸出規制違反疑惑への対応迫られる</title>
-      <link>https://kaztaira.github.io/research-feed/go/b2457ac28094.html</link>
-      <guid isPermaLink="false">urn:research:20261130:b2457ac28094</guid>
-      <source url="https://www.axios.com/2026/11/30/inside-this-weeks-jensen-palooza-on-the-hill">Axios</source>
-      <dc:creator>Axios</dc:creator>
-      <description>&lt;p&gt;CEOに復帰した黄仁勲氏だが、Washington での問題は始まったばかり。議会公聴会で厳しい質問に直面する見通し。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AI半導体の地政学的リスク、国際関係に影響&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Axios / 2026-11-30 10:15:04&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
-      <pubDate>Mon, 30 Nov 2026 10:15:04 GMT</pubDate>
-      <category>重要度4</category>
-      <category>AI regulation</category>
-    </item>
-    <item>
-      <title>[★4] (11/30 15:14) 国連でのAI規制議論、制御不能になる前に管理できるか</title>
-      <link>https://kaztaira.github.io/research-feed/go/da0b051f24bd.html</link>
-      <guid isPermaLink="false">urn:research:20261130:da0b051f24bd</guid>
-      <source url="https://www.ipsnews.net/2026/11/artificial-intelligence-at-the-un-can-it-be-controlled-before-it-becomes-too-powerful/">Inter Press Service</source>
-      <dc:creator>Inter Press Service</dc:creator>
-      <description>&lt;p&gt;国連レベルでのAI規制の議論と、AIが強大になりすぎる前に制御可能かという課題について分析。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 国際的AI規制の議論、市民社会への影響大&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Inter Press Service / 2026-11-30 06:14:14&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
-      <pubDate>Mon, 30 Nov 2026 06:14:14 GMT</pubDate>
-      <category>重要度4</category>
-      <category>AI regulation</category>
-    </item>
-    <item>
-      <title>[★4] (12/01 00:57) 成人の多くはデジタルID年齢確認より SNS をやめる方を選ぶ</title>
-      <link>https://kaztaira.github.io/research-feed/go/ac4287617914.html</link>
-      <guid isPermaLink="false">urn:research:20261130:ac4287617914</guid>
-      <source url="https://techcrunch.com/2026/11/30/most-adults-would-quit-social-media-than-comply-with-digital-id-age-checks/">TechCrunch</source>
-      <dc:creator>TechCrunch</dc:creator>
-      <description>&lt;p&gt;新たな年齢確認規則で運転免許証やパスポート提出を求められるくらいなら、SNSアカウントを放棄すると考える成人が多い。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; プライバシーvs規制の論争、市民社会に影響&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; TechCrunch / 2026-11-30 15:57:46&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
-      <pubDate>Mon, 30 Nov 2026 15:57:46 GMT</pubDate>
-      <category>重要度4</category>
-    </item>
-    <item>
-      <title>[★4] (11/30 11:42) SATを運営するカレッジボード、AIサイバー攻撃の可能性を調査</title>
-      <link>https://kaztaira.github.io/research-feed/go/f820da90e907.html</link>
-      <guid isPermaLink="false">urn:research:20261130:f820da90e907</guid>
-      <source url="https://abcnews.com/US/college-board-investigating-ai-cyberattack-exposed-user-data/story?id=138522837">ABC News</source>
-      <dc:creator>ABC News</dc:creator>
-      <description>&lt;p&gt;ユーザーデータが流出した可能性のあるAIサイバー攻撃をカレッジボードが調査中であると発表。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 教育機関を狙ったAI攻撃の事例、ブログテーマと一致&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; ABC News / 2026-11-30 02:42:24&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
-      <pubDate>Mon, 30 Nov 2026 02:42:24 GMT</pubDate>
-      <category>重要度4</category>
-    </item>
-    <item>
-      <title>[★4] (12/01 04:51) Anthropic、安全性・セキュリティ懸念で新AIモデルのリリースを延期</title>
-      <link>https://kaztaira.github.io/research-feed/go/5ca6f8591847.html</link>
-      <guid isPermaLink="false">urn:research:20261130:5ca6f8591847</guid>
-      <source url="https://www.10tv.com/article/news/nation-world/anthropic-postpones-releasing-new-ai-models-safety-security-concerns/507-d32f8340-f156-4788-8ffc-5ee9925c4055">10tv.com</source>
-      <dc:creator>10tv.com</dc:creator>
-      <description>&lt;p&gt;Anthropicが安全性とセキュリティ上の懸念を理由に、新たなAIモデルの発表を延期したと報じられた。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AI大手の安全性を理由にした延期は業界の潮流変化を示唆&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; 10tv.com / 2026-11-30 19:51:00&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
-      <pubDate>Mon, 30 Nov 2026 19:51:00 GMT</pubDate>
       <category>重要度4</category>
     </item>
   </channel>
