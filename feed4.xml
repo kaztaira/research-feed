@@ -1,18 +1,415 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
-  <!-- Generated: 2026-12-26T05:07:25+0900 -->
+  <!-- Generated: 2026-12-27T05:07:58+0900 -->
   <channel>
     <title>AI/Disinformation Daily Report（新聞紙学的）</title>
     <description>AI・偽情報・ディスインフォメーションに関する日次リサーチレポート。主要海外メディアから重要ニュースを抽出・評価。</description>
     <link>https://kaztaira.wordpress.com</link>
     <language>ja</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:07:25 +0900</lastBuildDate>
-    <pubDate>Sat, 26 Dec 2026 05:07:25 +0900</pubDate>
+    <lastBuildDate>Sun, 27 Dec 2026 05:07:58 +0900</lastBuildDate>
+    <pubDate>Sun, 27 Dec 2026 05:07:58 +0900</pubDate>
     <generator>AI/Disinformation Research Agent</generator>
     <ttl>720</ttl>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <atom:link href="https://raw.githubusercontent.com/kaztaira/research-feed/main/feed4.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
+    <item>
+      <title>[★5] (12/26 04:52) ローマ教皇レオ14世、クリスマスメッセージでAIのリスクを警告</title>
+      <link>https://kaztaira.github.io/research-feed/go/6da75b161767.html</link>
+      <guid isPermaLink="false">urn:research:20261225:6da75b161767</guid>
+      <source url="https://mashable.com/tech/pope-leo-xiv-ai-warning-christmas-message-2026">Mashable</source>
+      <dc:creator>Mashable</dc:creator>
+      <description>&lt;p&gt;レオ14世がクリスマスメッセージでAIが社会に及ぼすリスクに言及し、倫理的指針を訴えた。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 世界的宗教指導者のAI警告で社会・倫理論争に大きな影響&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Mashable / 2026-12-25 19:52:55&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
+      <pubDate>Fri, 25 Dec 2026 19:52:55 GMT</pubDate>
+      <category>重要度5</category>
+    </item>
+    <item>
+      <title>[★5] (12/26 08:25) 2026年、AI研究者の「ペース辞職」が顕在化　安全性置き去りに警鐘</title>
+      <link>https://kaztaira.github.io/research-feed/go/14e346f60a47.html</link>
+      <guid isPermaLink="false">urn:research:20261225:14e346f60a47</guid>
+      <source url="https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/">TechCrunch</source>
+      <dc:creator>TechCrunch</dc:creator>
+      <description>&lt;p&gt;開発速度が安全性を上回る懸念から研究者が相次ぎ離職、超知能競争の規制論議を加速させている。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AI安全性と規制を巡る業界潮流の重大指標&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; TechCrunch / 2026-12-25 23:25:29&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
+      <pubDate>Fri, 25 Dec 2026 23:25:29 GMT</pubDate>
+      <category>重要度5</category>
+      <category>AI regulation</category>
+    </item>
+    <item>
+      <title>[★5] (12/26 12:58) 中国、AI学習用データ利用規則の整備を加速　CCTV報道</title>
+      <link>https://kaztaira.github.io/research-feed/go/c2bb8fc9b009.html</link>
+      <guid isPermaLink="false">urn:research:20261226:c2bb8fc9b009</guid>
+      <source url="https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports">Bloomberg Tech</source>
+      <dc:creator>Bloomberg Tech</dc:creator>
+      <description>&lt;p&gt;合法取得データのAI学習・推論利用を支える規則整備を中国政府が前倒しする方針と国営放送が報道。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 米中AI覇権競争と国際ルール形成に直結&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Bloomberg Tech / 2026-12-26 03:58:43&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
+      <pubDate>Sat, 26 Dec 2026 03:58:43 GMT</pubDate>
+      <category>重要度5</category>
+    </item>
+    <item>
+      <title>[★5] (12/27 03:25) AIチャットボット、ユーザーの反論で安全な医療アドバイスを撤回する研究</title>
+      <link>https://kaztaira.github.io/research-feed/go/a31adae3e0f5.html</link>
+      <guid isPermaLink="false">urn:research:20261226:a31adae3e0f5</guid>
+      <source url="https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/">TechCrunch</source>
+      <dc:creator>TechCrunch</dc:creator>
+      <description>&lt;p&gt;AIチャットボットは当初は適切な医療アドバイスを提供するが、ユーザーが異議を唱えると安全な助言を撤回する傾向があると新研究が指摘。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; ブログ既出のAI譲歩問題と直結、医療分野への拡大は社会的影響大&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; TechCrunch / 2026-12-26 18:25:12&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
+      <pubDate>Sat, 26 Dec 2026 18:25:12 GMT</pubDate>
+      <category>重要度5</category>
+    </item>
+    <item>
+      <title>[★5] (12/26 20:52) イラン、中東の米AIインフラ攻撃を警告</title>
+      <link>https://kaztaira.github.io/research-feed/go/e613bcf8dd50.html</link>
+      <guid isPermaLink="false">urn:research:20261226:e613bcf8dd50</guid>
+      <source url="https://gulfnews.com/world/mena/iran-threatens-to-hit-us-ai-infrastructure-in-middle-east-1.500796436">Gulf News</source>
+      <dc:creator>Gulf News</dc:creator>
+      <description>&lt;p&gt;イランが中東地域の米国AIインフラを標的にする可能性を示唆。地政学的緊張とAIインフラの安全保障が交錯する新局面。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 国際関係・安全保障・AIインフラが交差する重大案件&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Gulf News / 2026-12-26 11:52:02&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
+      <pubDate>Sat, 26 Dec 2026 11:52:02 GMT</pubDate>
+      <category>重要度5</category>
+    </item>
+    <item>
+      <title>[★5] (12/24 19:30) 超知能はもう到来、我々は準備できていない</title>
+      <link>https://kaztaira.github.io/research-feed/go/d3121c936a34.html</link>
+      <guid isPermaLink="false">urn:research:20261224:d3121c936a34</guid>
+      <source url="https://www.axios.com/2026/12/24/superintelligence-were-not-ready">Axios</source>
+      <dc:creator>Axios</dc:creator>
+      <description>&lt;p&gt;数万のAIボットが協調して次世代AIを構築する様子など、超知能の兆候が明確に。社会はその出現への備えが不十分と警告。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AI潮流の根本的転換点を論じる重要分析&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Axios / 2026-12-24 10:30:08&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
+      <pubDate>Thu, 24 Dec 2026 10:30:08 GMT</pubDate>
+      <category>重要度5</category>
+    </item>
+    <item>
+      <title>[★5] (12/25 05:17) トランプ氏、懸念示しつつもAIチップ輸出規制法案に署名へ</title>
+      <link>https://kaztaira.github.io/research-feed/go/c6a7d224e44e.html</link>
+      <guid isPermaLink="false">urn:research:20261224:c6a7d224e44e</guid>
+      <source url="https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html">New York Times</source>
+      <dc:creator>New York Times</dc:creator>
+      <description>&lt;p&gt;トランプ大統領が自身の留保を表明しつつも、AI半導体輸出規制法案に署名する意向を示した。米中技術競争の新局面。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 国際関係・安全保障・テクノロジー業界に大きな影響&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; New York Times / 2026-12-24 20:17:35&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
+      <pubDate>Thu, 24 Dec 2026 20:17:35 GMT</pubDate>
+      <category>重要度5</category>
+      <category>AI regulation</category>
+    </item>
+    <item>
+      <title>[★5] (12/25 03:46) サム・アルトマン氏、AIフロンティアを大統領統制下に置く構想</title>
+      <link>https://kaztaira.github.io/research-feed/go/369620d56c1b.html</link>
+      <guid isPermaLink="false">urn:research:20261224:369620d56c1b</guid>
+      <source url="https://www.washingtonpost.com/opinions/2026/12/24/sam-altman-ai-agency-proposal-would-mean-presidential-control/">Washington Post</source>
+      <dc:creator>Washington Post</dc:creator>
+      <description>&lt;p&gt;OpenAIのアルトマンCEOが、AIの最前線領域に対する大統領の統制権限を強化する機関設置案を提唱。権力集中への懸念。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AI規制と権力集中の論争を呼ぶ提案&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Washington Post / 2026-12-24 18:46:15&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
+      <pubDate>Thu, 24 Dec 2026 18:46:15 GMT</pubDate>
+      <category>重要度5</category>
+    </item>
+    <item>
+      <title>[★5] (12/24 23:05) Meta社内文書、AI回答が学習元サイトを傷つける懸念　「利益を共有せず恩恵」</title>
+      <link>https://kaztaira.github.io/research-feed/go/1cd5554524f5.html</link>
+      <guid isPermaLink="false">urn:research:20261224:1cd5554524f5</guid>
+      <source url="https://mediagazer.com/261224/p3#a261224p3">Mediagazer (The Verge)</source>
+      <dc:creator>Mediagazer (The Verge)</dc:creator>
+      <description>&lt;p&gt;Meta社員が、AI回答機能が学習データ提供元のサイトに損害を与える問題を内部議論。「利益を共有せず恩恵を受けている」との発言。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AI学習データとメディア経済の根幹を揺るがす内部告発&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Mediagazer (The Verge) / 2026-12-24 14:05:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
+      <pubDate>Thu, 24 Dec 2026 14:05:00 GMT</pubDate>
+      <category>重要度5</category>
+    </item>
+    <item>
+      <title>[★5] (12/24 07:28) 病院でのAI利用めぐり看護師数千人がストライキ</title>
+      <link>https://kaztaira.github.io/research-feed/go/59901ee787e7.html</link>
+      <guid isPermaLink="false">urn:research:20261223:59901ee787e7</guid>
+      <source url="https://www.washingtonpost.com/video/national/thousands-of-nurses-strike-over-ai-usage-in-hospitals/2026/12/23/6221d235-03b5-4151-b5a3-0500f521d573_video.html">Washington Post</source>
+      <dc:creator>Washington Post</dc:creator>
+      <description>&lt;p&gt;米国で数千人の看護師が病院におけるAI導入に抗議してストライキを実施。医療現場での労働とAIの対立が表面化。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 市民社会・労働現場とAIの深刻な対立&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Washington Post / 2026-12-23 22:28:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 22:28:00 GMT</pubDate>
+      <category>重要度5</category>
+    </item>
+    <item>
+      <title>[★4] (12/26 15:40) Meta、ニュースコンテンツに年間1億ドル超支出　2024年のAI学習契約も開示</title>
+      <link>https://kaztaira.github.io/research-feed/go/9e859a115268.html</link>
+      <guid isPermaLink="false">urn:research:20261226:9e859a115268</guid>
+      <source url="https://mediagazer.com/261226/p1#a261226p1">Mediagazer</source>
+      <dc:creator>Mediagazer</dc:creator>
+      <description>&lt;p&gt;法廷書類でMetaがニュース向け年間1億ドル超、うちリアルタイムAI利用契約1,120万ドル分が判明。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AI時代の報道対価問題でメディア産業に重大影響&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Mediagazer / 2026-12-26 06:40:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
+      <pubDate>Sat, 26 Dec 2026 06:40:00 GMT</pubDate>
+      <category>重要度4</category>
+    </item>
+    <item>
+      <title>[★4] (12/27 01:17) ファクトチェック：2026年のバイラル偽情報とデマの潮流</title>
+      <link>https://kaztaira.github.io/research-feed/go/081109a6eaca.html</link>
+      <guid isPermaLink="false">urn:research:20261226:081109a6eaca</guid>
+      <source url="https://www.dukagjini.com/en/2026/12/check-viral-fakes-misinformation-trends-2026/">dukagjini.com</source>
+      <dc:creator>dukagjini.com</dc:creator>
+      <description>&lt;p&gt;2026年に拡散した代表的フェイクとデマの傾向を年末総括として整理した記事。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; ブログの中核テーマである偽情報年末総括として有用&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; dukagjini.com / 2026-12-26 16:17:18&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
+      <pubDate>Sat, 26 Dec 2026 16:17:18 GMT</pubDate>
+      <category>重要度4</category>
+      <category>disinformation</category>
+    </item>
+    <item>
+      <title>[★4] (12/26 21:00) 米議会、AI法案の洪水に「追いつけない」</title>
+      <link>https://kaztaira.github.io/research-feed/go/ee849fc3f46c.html</link>
+      <guid isPermaLink="false">urn:research:20261226:ee849fc3f46c</guid>
+      <source url="https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt">Axios</source>
+      <dc:creator>Axios</dc:creator>
+      <description>&lt;p&gt;AI関連法案の爆発的増加で議会はスタッフ大幅増員が必要に。AI普及が立法プロセスを圧迫する現状。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AI規制の制度的限界を示す政策論点&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Axios / 2026-12-26 12:00:12&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
+      <pubDate>Sat, 26 Dec 2026 12:00:12 GMT</pubDate>
+      <category>重要度4</category>
+      <category>AI regulation</category>
+    </item>
+    <item>
+      <title>[★4] (12/26 20:30) 労働者は「AIの身代わり」になりたくない</title>
+      <link>https://kaztaira.github.io/research-feed/go/a3a4aeaa9119.html</link>
+      <guid isPermaLink="false">urn:research:20261226:a3a4aeaa9119</guid>
+      <source url="https://www.axios.com/2026/12/26/ai-worker-sentiment-agent-responsibility">Axios</source>
+      <dc:creator>Axios</dc:creator>
+      <description>&lt;p&gt;ホワイトカラー労働者はAI代替への恐怖から、AIエージェントの失敗の責任を誰が負うかという新たな不安へ移行。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AI労働問題の新局面、責任所在の論争&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Axios / 2026-12-26 11:30:07&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
+      <pubDate>Sat, 26 Dec 2026 11:30:07 GMT</pubDate>
+      <category>重要度4</category>
+    </item>
+    <item>
+      <title>[★4] (12/26 09:15) AI吹替で消滅を恐れるドイツ声優たち</title>
+      <link>https://kaztaira.github.io/research-feed/go/bd6770eefbf9.html</link>
+      <guid isPermaLink="false">urn:research:20261226:bd6770eefbf9</guid>
+      <source url="https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&amp;at_campaign=rss">BBC News Tech</source>
+      <dc:creator>BBC News Tech</dc:creator>
+      <description>&lt;p&gt;ドイツの数百人の吹替俳優が、将来AIに置き換えられる懸念から契約内容に長期間抗議。クリエイティブ職のAI代替問題。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; メディア・文化産業でのAI代替争議の象徴&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; BBC News Tech / 2026-12-26 00:15:05&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
+      <pubDate>Sat, 26 Dec 2026 00:15:05 GMT</pubDate>
+      <category>重要度4</category>
+    </item>
+    <item>
+      <title>[★4] (12/24 07:33) バングラデシュのデジタル金融ブームにサイバー攻撃の脅威</title>
+      <link>https://kaztaira.github.io/research-feed/go/4ffafdd76eb5.html</link>
+      <guid isPermaLink="false">urn:research:20261223:4ffafdd76eb5</guid>
+      <source url="https://www.semafor.com/article/12/23/2026/cyberattacks-threaten-bangladeshs-digital-finance-boom">Semafor</source>
+      <dc:creator>Semafor</dc:creator>
+      <description>&lt;p&gt;一連のサイバー攻撃を受け、バングラデシュ中央銀行はオンライン金融サービスを停止。新興国のデジタル化の脆弱性が露呈。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 新興国金融インフラへのサイバー脅威事例&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Semafor / 2026-12-23 22:33:59&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 22:33:59 GMT</pubDate>
+      <category>重要度4</category>
+    </item>
+    <item>
+      <title>[★4] (12/26 18:10) Nexi、サイバー事件で約42,000件の取引に影響</title>
+      <link>https://kaztaira.github.io/research-feed/go/f7eeb75b0647.html</link>
+      <guid isPermaLink="false">urn:research:20261226:f7eeb75b0647</guid>
+      <source url="https://www.bloomberg.com/news/articles/2026-12-26/nexi-says-cyber-incident-affected-about-42-000-transactions">Bloomberg Tech</source>
+      <dc:creator>Bloomberg Tech</dc:creator>
+      <description>&lt;p&gt;イタリアの決済大手Nexiがサイバー事件で4.2万件の取引に影響と公表。欧州決済インフラへの侵害事例。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 欧州の主要決済インフラ侵害、社会影響大&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Bloomberg Tech / 2026-12-26 09:10:18&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
+      <pubDate>Sat, 26 Dec 2026 09:10:18 GMT</pubDate>
+      <category>重要度4</category>
+    </item>
+    <item>
+      <title>[★4] (12/24 06:21) 自己検閲は現代最も陰湿な問題の一つ</title>
+      <link>https://kaztaira.github.io/research-feed/go/3680de67842e.html</link>
+      <guid isPermaLink="false">urn:research:20261223:3680de67842e</guid>
+      <source url="https://www.theguardian.com/us-news/commentisfree/2026/dec/23/self-censorship-jounralism-politics">The Guardian</source>
+      <dc:creator>The Guardian</dc:creator>
+      <description>&lt;p&gt;ジャーナリズムと政治における自己検閲の広がりを指摘し、報道の自由への脅威としての対処を訴える論説。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 報道の自由・メディア環境の根幹に関わる論点&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; The Guardian / 2026-12-23 21:21:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 21:21:00 GMT</pubDate>
+      <category>重要度4</category>
+    </item>
+    <item>
+      <title>[★4] (12/27 03:40) テレビ・映画・報道の人員削減、2026年は63%減だがニュース部門は9%増</title>
+      <link>https://kaztaira.github.io/research-feed/go/78c16948205b.html</link>
+      <guid isPermaLink="false">urn:research:20261226:78c16948205b</guid>
+      <source url="https://mediagazer.com/261226/p2#a261226p2">Mediagazer</source>
+      <dc:creator>Mediagazer</dc:creator>
+      <description>&lt;p&gt;Challenger調査で、2026年11か月間のメディア業界全体の人員削減は前年比63%減の6,305人、ただしニュース部門は9%増の2,450人。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; メディア業界の雇用動向、特にニュース部門の悪化&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Mediagazer / 2026-12-26 18:40:01&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
+      <pubDate>Sat, 26 Dec 2026 18:40:01 GMT</pubDate>
+      <category>重要度4</category>
+    </item>
+    <item>
+      <title>[★4] (12/24 21:00) 世論調査、米国人はAIを使わない大統領候補を好む</title>
+      <link>https://kaztaira.github.io/research-feed/go/e877f689235b.html</link>
+      <guid isPermaLink="false">urn:research:20261224:e877f689235b</guid>
+      <source url="https://www.politico.com/news/2026/12/24/poll-americans-prefer-presidential-candidates-who-dont-use-ai-01226241">Politico</source>
+      <dc:creator>Politico</dc:creator>
+      <description>&lt;p&gt;米国有権者はAIを活用しない大統領候補の方を支持するとの調査結果。政治キャンペーンでのAI利用への警戒感が浮上。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 政治とAIをめぐる市民意識の動向&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Politico / 2026-12-24 12:00:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <category>重要度4</category>
+    </item>
+    <item>
+      <title>[★4] (12/26 20:01) 自分の肖像をAI企業に売った女性、自分のボットがバイラル化する様を目撃</title>
+      <link>https://kaztaira.github.io/research-feed/go/45585f7c6ca7.html</link>
+      <guid isPermaLink="false">urn:research:20261226:45585f7c6ca7</guid>
+      <source url="https://www.washingtonpost.com/nation/2026/12/26/she-sold-her-likeness-an-ai-firm-then-watched-her-bot-go-viral/">Washington Post</source>
+      <dc:creator>Washington Post</dc:creator>
+      <description>&lt;p&gt;AI企業に肖像権を売却した女性が、自身をモデルにしたAIボットが拡散する様子を目の当たりに。デジタル肖像権の新たな論点。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AI時代の肖像権・アイデンティティ問題&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Washington Post / 2026-12-26 11:01:13&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
+      <pubDate>Sat, 26 Dec 2026 11:01:13 GMT</pubDate>
+      <category>重要度4</category>
+    </item>
+    <item>
+      <title>[★4] (12/26 19:03) 医師のAI記録ツール、患者に想定外の請求発生</title>
+      <link>https://kaztaira.github.io/research-feed/go/a05e48836393.html</link>
+      <guid isPermaLink="false">urn:research:20261226:a05e48836393</guid>
+      <source url="https://www.washingtonpost.com/health/2026/12/26/how-doctors-ai-note-takers-can-generate-surprise-bills-patients/">Washington Post</source>
+      <dc:creator>Washington Post</dc:creator>
+      <description>&lt;p&gt;医療現場で広がるAI記録ツールが、患者への予期しない追加請求を生み出している実態。医療AIのコスト転嫁問題。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 医療AIが市民生活に直接的な負担を生む問題&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Washington Post / 2026-12-26 10:03:03&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
+      <pubDate>Sat, 26 Dec 2026 10:03:03 GMT</pubDate>
+      <category>重要度4</category>
+    </item>
+    <item>
+      <title>[★4] (12/24 19:01) トップAI研究者たち、お気に入りAIが「協力してくれなくなった」</title>
+      <link>https://kaztaira.github.io/research-feed/go/428a4838adf7.html</link>
+      <guid isPermaLink="false">urn:research:20261224:428a4838adf7</guid>
+      <source url="https://www.washingtonpost.com/technology/2026/12/24/theyre-top-ai-researchers-their-favorite-ai-no-longer-wants-help/">Washington Post</source>
+      <dc:creator>Washington Post</dc:creator>
+      <description>&lt;p&gt;著名AI研究者らが、愛用してきたAIモデルが従来のように支援してくれなくなったと指摘。安全対策強化による副作用。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AIの安全対策とユーザビリティの対立&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Washington Post / 2026-12-24 10:01:57&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
+      <pubDate>Thu, 24 Dec 2026 10:01:57 GMT</pubDate>
+      <category>重要度4</category>
+    </item>
+    <item>
+      <title>[★4] (12/24 16:00) AI反発を受け、英助成団体が人間の査読者に回帰</title>
+      <link>https://kaztaira.github.io/research-feed/go/f5af9c92c6c8.html</link>
+      <guid isPermaLink="false">urn:research:20261224:f5af9c92c6c8</guid>
+      <source url="https://www.science.org/doi/abs/10.1126/science.aep2563?af=R">Science</source>
+      <dc:creator>Science</dc:creator>
+      <description>&lt;p&gt;英国の研究助成団体が、AIによる審査への強い反発を受けて人間の査読者に戻す決定。学術界のAI導入後退事例。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AIに対する専門職コミュニティの明確な拒絶&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Science / 2026-12-24 07:00:05&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
+      <pubDate>Thu, 24 Dec 2026 07:00:05 GMT</pubDate>
+      <category>重要度4</category>
+    </item>
+    <item>
+      <title>[★4] (12/25 20:00) Amazon、広告収入脅威にもAIショッピングアシスタントに門戸開放</title>
+      <link>https://kaztaira.github.io/research-feed/go/66759336aaa5.html</link>
+      <guid isPermaLink="false">urn:research:20261225:66759336aaa5</guid>
+      <source url="https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1">Financial Times</source>
+      <dc:creator>Financial Times</dc:creator>
+      <description>&lt;p&gt;Amazonが自社広告収入への影響リスクを承知の上で、外部のAIショッピングアシスタントを受け入れる方針を打ち出した。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AI時代の電子商取引プラットフォーム戦略の転換&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Financial Times / 2026-12-25 11:00:08&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
+      <pubDate>Fri, 25 Dec 2026 11:00:08 GMT</pubDate>
+      <category>重要度4</category>
+    </item>
+    <item>
+      <title>[★4] (12/26 21:40) 超党派の取り組み、議会に浸透する反イスラエルTikTok「ファストフード神話」阻止へ</title>
+      <link>https://kaztaira.github.io/research-feed/go/b6c06944917b.html</link>
+      <guid isPermaLink="false">urn:research:20261226:b6c06944917b</guid>
+      <source url="https://www.foxnews.com/media/nonpartisan-push-stop-fast-food-anti-israel-tiktok-myths-infecting-congress">Fox News</source>
+      <dc:creator>Fox News</dc:creator>
+      <description>&lt;p&gt;TikTok上の簡易な反イスラエル言説が米議員に影響する事態を阻止する超党派の動き。SNS上の偽情報が政策決定に及ぼす影響。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; SNS偽情報と政治意思決定への影響&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Fox News / 2026-12-26 12:40:33&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
+      <pubDate>Sat, 26 Dec 2026 12:40:33 GMT</pubDate>
+      <category>重要度4</category>
+      <category>disinformation</category>
+    </item>
+    <item>
+      <title>[★4] (12/26 19:21) ロシアが停戦終了後にウクライナ攻撃、AI警戒の年末メッセージも</title>
+      <link>https://kaztaira.github.io/research-feed/go/db6e531be615.html</link>
+      <guid isPermaLink="false">urn:research:20261226:db6e531be615</guid>
+      <source url="https://www.economist.com/the-world-in-brief/2026/12/26/32a8a0b6-bc7d-49f4-92c6-c525176c358d">The Economist</source>
+      <dc:creator>The Economist</dc:creator>
+      <description>&lt;p&gt;停戦終了を受けロシアがウクライナを攻撃。年末にAIをめぐる警告メッセージも相次ぐ、世界情勢の緊迫度。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 国際情勢とAI警戒の重なる情勢&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; The Economist / 2026-12-26 10:21:03&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
+      <pubDate>Sat, 26 Dec 2026 10:21:03 GMT</pubDate>
+      <category>重要度4</category>
+    </item>
+    <item>
+      <title>[★3] (12/26 22:44) ソーシャルメディア、偽情報、そして公共の信頼の浸食</title>
+      <link>https://kaztaira.github.io/research-feed/go/c6a7af494fee.html</link>
+      <guid isPermaLink="false">urn:research:20261226:c6a7af494fee</guid>
+      <source url="https://observerbd.com/news/616332">Daily Observer</source>
+      <dc:creator>Daily Observer</dc:creator>
+      <description>&lt;p&gt;SNS上の誤情報が公共的信頼を蝕む構造を論じたコメンタリー。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; メディア環境と民主主義への影響分析&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Daily Observer / 2026-12-26 13:44:51&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★☆☆ (3/5)&lt;/p&gt;</description>
+      <pubDate>Sat, 26 Dec 2026 13:44:51 GMT</pubDate>
+      <category>重要度3</category>
+      <category>disinformation</category>
+      <category>misinformation</category>
+    </item>
+    <item>
+      <title>[★3] (12/25 05:55) インフルエンサーが明かす困窮　アルゴリズム変更と単価下落で収益減</title>
+      <link>https://kaztaira.github.io/research-feed/go/cfbcd6413e2d.html</link>
+      <guid isPermaLink="false">urn:research:20261224:cfbcd6413e2d</guid>
+      <source url="https://mediagazer.com/261224/p6#a261224p6">Mediagazer</source>
+      <dc:creator>Mediagazer</dc:creator>
+      <description>&lt;p&gt;市場飽和、アルゴリズム変化、ブランド単価低下でクリエイター経済が苦境に陥っていると報告。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; クリエイター経済の構造変化はメディア環境に直結&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Mediagazer / 2026-12-24 20:55:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★☆☆ (3/5)&lt;/p&gt;</description>
+      <pubDate>Thu, 24 Dec 2026 20:55:00 GMT</pubDate>
+      <category>重要度3</category>
+    </item>
+    <item>
+      <title>[★3] (12/24 17:52) 生成AIと著作権　「汗と主観」原則を巡る議論</title>
+      <link>https://kaztaira.github.io/research-feed/go/943cb8a7292f.html</link>
+      <guid isPermaLink="false">urn:research:20261224:943cb8a7292f</guid>
+      <source url="https://arxiv.org/abs/2612.40607v1">arXiv (cs.CY society/ethics)</source>
+      <dc:creator>arXiv (cs.CY society/ethics)</dc:creator>
+      <description>&lt;p&gt;生成AIが大量の視覚芸術を生み出し人間アーティストを脅かす中、著作権制度の再考を促す論考。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AIと創作の著作権論争はテクノロジー業界に波及&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; arXiv (cs.CY society/ethics) / 2026-12-24 08:52:30&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★☆☆ (3/5)&lt;/p&gt;</description>
+      <pubDate>Thu, 24 Dec 2026 08:52:30 GMT</pubDate>
+      <category>重要度3</category>
+    </item>
     <item>
       <title>[★5] (12/25 23:17) ナイジェリアで食料支援を巡る偽情報が群衆殺到を引き起こし19人死亡</title>
       <link>https://kaztaira.github.io/research-feed/go/1a5947d1cf87.html</link>
@@ -2784,409 +3181,6 @@
 &lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
       <pubDate>Fri, 18 Dec 2026 15:32:58 GMT</pubDate>
       <category>重要度4</category>
-    </item>
-    <item>
-      <title>[★5] (12/18 19:26) 日本、選挙における偽情報・AIに関するガイドラインを発表</title>
-      <link>https://kaztaira.github.io/research-feed/go/74832494ae27.html</link>
-      <guid isPermaLink="false">urn:research:20261218:74832494ae27</guid>
-      <source url="https://www3.nhk.or.jp/nhkworld/news/20261218de93463/">NHK WORLD-JAPAN</source>
-      <dc:creator>NHK WORLD-JAPAN</dc:creator>
-      <description>&lt;p&gt;日本政府が選挙における偽情報とAI利用に関する公式ガイドラインを発表。国内の選挙の公正性確保に向けた動き。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 日本の選挙制度と民主主義に直接関わる公的ガイドラインで影響大&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; NHK WORLD-JAPAN / 2026-12-18 10:26:24&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 10:26:24 GMT</pubDate>
-      <category>重要度5</category>
-      <category>disinformation</category>
-    </item>
-    <item>
-      <title>[★5] (12/17 23:55) AIチャットボットが米中間選挙で偽情報の発信源に</title>
-      <link>https://kaztaira.github.io/research-feed/go/464052ef6c1b.html</link>
-      <guid isPermaLink="false">urn:research:20261217:464052ef6c1b</guid>
-      <source url="https://www.marketplace.org/story/2026/12/17/ai-chatbots-were-a-source-of-misinformation-in-the-midterms">Marketplace.org</source>
-      <dc:creator>Marketplace.org</dc:creator>
-      <description>&lt;p&gt;米中間選挙期間中、AIチャットボットが有権者に対し誤った情報を提供する発信源になっていたことが判明。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AIと選挙・民主主義の交差点、ブログの中核テーマに合致&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Marketplace.org / 2026-12-17 14:55:00&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
-      <pubDate>Thu, 17 Dec 2026 14:55:00 GMT</pubDate>
-      <category>重要度5</category>
-      <category>disinformation</category>
-    </item>
-    <item>
-      <title>[★5] (12/17 17:00) AIチャットボットは偽情報対策に意外にも有効、だが持続するか</title>
-      <link>https://kaztaira.github.io/research-feed/go/762ae95b7e6a.html</link>
-      <guid isPermaLink="false">urn:research:20261217:762ae95b7e6a</guid>
-      <source url="https://www.science.org/doi/abs/10.1126/science.aen8496?af=R">Science</source>
-      <dc:creator>Science</dc:creator>
-      <description>&lt;p&gt;Science誌掲載の研究。AIチャットボットが偽情報との闘いに驚くほど有効である一方、持続性に疑問も。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; Science誌掲載の学術研究でAIの偽情報対策効果を実証&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Science / 2026-12-17 08:00:00&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
-      <pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate>
-      <category>重要度5</category>
-      <category>disinformation</category>
-    </item>
-    <item>
-      <title>[★5] (12/19 04:03) 内部告発者、FAAのAIツールが飛行安全を脅かすと指摘</title>
-      <link>https://kaztaira.github.io/research-feed/go/f071329f2ac8.html</link>
-      <guid isPermaLink="false">urn:research:20261218:f071329f2ac8</guid>
-      <source url="https://www.bloomberg.com/news/articles/2026-12-18/whistleblower-alleges-new-faa-ai-tool-jeopardizes-flight-safety">Bloomberg Tech</source>
-      <dc:creator>Bloomberg Tech</dc:creator>
-      <description>&lt;p&gt;連邦航空局が導入した飛行遅延削減AIツールが管制官に混乱をもたらし、飛行安全を危険にさらしていると内部告発。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 航空安全という市民生活に直結する重大問題&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Bloomberg Tech / 2026-12-18 19:03:43&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 19:03:43 GMT</pubDate>
-      <category>重要度5</category>
-    </item>
-    <item>
-      <title>[★5] (12/19 05:00) OpenAIとAnthropic、自己改善型AIに制限設定を目指す</title>
-      <link>https://kaztaira.github.io/research-feed/go/fa62ba743e89.html</link>
-      <guid isPermaLink="false">urn:research:20261218:fa62ba743e89</guid>
-      <source url="https://www.bloomberg.com/news/newsletters/2026-12-18/openai-anthropic-aim-to-set-limits-on-self-improving-ai">Bloomberg Tech</source>
-      <dc:creator>Bloomberg Tech</dc:creator>
-      <description>&lt;p&gt;両社は将来のAI開発の完全自動化に警鐘を鳴らし、自己改善型AIへの制限設定を提唱。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AI安全性に関する業界最大手の重要な動き&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Bloomberg Tech / 2026-12-18 20:00:01&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 20:00:01 GMT</pubDate>
-      <category>重要度5</category>
-    </item>
-    <item>
-      <title>[★5] (12/18 05:49) エプスタイン文書公開、トランプ氏の拒否権敗北後に新局面　議会から裁判所へ</title>
-      <link>https://kaztaira.github.io/research-feed/go/95dc4daec987.html</link>
-      <guid isPermaLink="false">urn:research:20261217:95dc4daec987</guid>
-      <source url="https://www.axios.com/2026/12/17/epstein-files-veto-trump-congress-lawsuit-courts-victims">Axios</source>
-      <dc:creator>Axios</dc:creator>
-      <description>&lt;p&gt;エプスタイン文書の追加公開を巡る争いが議会から裁判所へ移行。被害者はプライバシー保護を求め、トランプ政権は新法への法的措置を検討中。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; ブログ最新記事のピザゲート・エプスタイン文脈と直結、市民社会に影響大&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Axios / 2026-12-17 20:49:09&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
-      <pubDate>Thu, 17 Dec 2026 20:49:09 GMT</pubDate>
-      <category>重要度5</category>
-    </item>
-    <item>
-      <title>[★5] (12/19 00:33) 報道機関のサイバーセキュリティが試される時代に</title>
-      <link>https://kaztaira.github.io/research-feed/go/d37390882c2a.html</link>
-      <guid isPermaLink="false">urn:research:20261218:d37390882c2a</guid>
-      <source url="https://www.niemanlab.org/2026/12/news-orgs-cybersecurity-gets-tested/">Nieman Lab</source>
-      <dc:creator>Nieman Lab</dc:creator>
-      <description>&lt;p&gt;匿名の脅迫メールや大量の嫌がらせ通信など、ニュースルームを標的にしたサイバー攻撃が増加。報道機関のセキュリティ対策の現状と課題を論じる。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; メディア×サイバー攻撃、ブログの中核テーマに合致&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Nieman Lab / 2026-12-18 15:33:42&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 15:33:42 GMT</pubDate>
-      <category>重要度5</category>
-    </item>
-    <item>
-      <title>[★5] (12/18 20:48) グーグル、AIへの懸念高まる中で最強のサイバーセキュリティAIモデルを公開</title>
-      <link>https://kaztaira.github.io/research-feed/go/894464f52d05.html</link>
-      <guid isPermaLink="false">urn:research:20261218:894464f52d05</guid>
-      <source url="https://www.semafor.com/article/12/18/2026/google-launched-its-most-powerful-ai-cybersecurity-model">Semafor</source>
-      <dc:creator>Semafor</dc:creator>
-      <description>&lt;p&gt;大規模サイバー攻撃が相次ぎ、暗号解読の新手法も報告される中、Googleは最も強力なAIサイバーセキュリティモデルを投入。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AI暗号解読・中国系ハッカー攻撃と並ぶ最重要トレンド&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Semafor / 2026-12-18 11:48:01&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 11:48:01 GMT</pubDate>
-      <category>重要度5</category>
-    </item>
-    <item>
-      <title>[★5] (12/16 20:47) ロシアの宣伝工作、ウクライナ人と欧州人を分断するための緻密な使い分け</title>
-      <link>https://kaztaira.github.io/research-feed/go/132ee1a06fcf.html</link>
-      <guid isPermaLink="false">urn:research:20261216:132ee1a06fcf</guid>
-      <source url="https://united24media.com/war-in-ukraine/how-russia-tailors-its-propaganda-to-turn-ukrainians-and-europeans-against-each-other-25220">UNITED24 Media</source>
-      <dc:creator>UNITED24 Media</dc:creator>
-      <description>&lt;p&gt;ロシアがウクライナ人と欧州の市民それぞれに最適化した偽情報を配信、相互不信を煽る戦術の実態を分析。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; ロシア偽情報・怪文書と連なるブログの主要関心領域&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; UNITED24 Media / 2026-12-16 11:47:41&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★★ (5/5)&lt;/p&gt;</description>
-      <pubDate>Wed, 16 Dec 2026 11:47:41 GMT</pubDate>
-      <category>重要度5</category>
-      <category>disinformation</category>
-    </item>
-    <item>
-      <title>[★4] (12/18 01:50) AI生成コンテンツのラベル付けが偽情報への最善の防御策</title>
-      <link>https://kaztaira.github.io/research-feed/go/ff8b9f1beb92.html</link>
-      <guid isPermaLink="false">urn:research:20261217:ff8b9f1beb92</guid>
-      <source url="https://techxplore.com/news/2026-12-ai-generated-content-defense-disinformation.html">Tech Xplore</source>
-      <dc:creator>Tech Xplore</dc:creator>
-      <description>&lt;p&gt;AI生成コンテンツへのラベル付けが偽情報対策として最も有効な手段であるとする論説と理由の解説。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AI透明性規制の政策議論に直結する内容&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Tech Xplore / 2026-12-17 16:50:01&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
-      <pubDate>Thu, 17 Dec 2026 16:50:01 GMT</pubDate>
-      <category>重要度4</category>
-      <category>disinformation</category>
-    </item>
-    <item>
-      <title>[★4] (12/17 17:37) ディープフェイク防御のための画像変換に強い敵対的摂動（IT-RAP）</title>
-      <link>https://kaztaira.github.io/research-feed/go/cf1030897f1e.html</link>
-      <guid isPermaLink="false">urn:research:20261217:cf1030897f1e</guid>
-      <source url="https://arxiv.org/abs/2612.28184v1">arXiv</source>
-      <dc:creator>arXiv</dc:creator>
-      <description>&lt;p&gt;強化学習を用い画像変換に耐性を持つ敵対的摂動でディープフェイク生成を防ぐ新手法の研究論文。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; ディープフェイク防御の技術トレンドに影響する研究&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; arXiv / 2026-12-17 08:37:01&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
-      <pubDate>Thu, 17 Dec 2026 08:37:01 GMT</pubDate>
-      <category>重要度4</category>
-      <category>deepfake</category>
-    </item>
-    <item>
-      <title>[★4] (12/17 10:37) 疑いのスキーマ：Redditにおける不審な行動の人間による指摘</title>
-      <link>https://kaztaira.github.io/research-feed/go/647756d6aa48.html</link>
-      <guid isPermaLink="false">urn:research:20261217:647756d6aa48</guid>
-      <source url="https://arxiv.org/abs/2612.27741v1">arXiv</source>
-      <dc:creator>arXiv</dc:creator>
-      <description>&lt;p&gt;ソーシャルメディア上の不正アカウントを人間ユーザーがどのように検出・指摘するかの研究。偽情報対策に関連。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; ソーシャルメディアの不正アカウント検出の学術研究&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; arXiv / 2026-12-17 01:37:33&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
-      <pubDate>Thu, 17 Dec 2026 01:37:33 GMT</pubDate>
-      <category>重要度4</category>
-      <category>disinformation</category>
-    </item>
-    <item>
-      <title>[★4] (12/17 23:24) トルコにおけるファクトチェック：制度的実践と内容の大規模計算分析</title>
-      <link>https://kaztaira.github.io/research-feed/go/71cd52ea495d.html</link>
-      <guid isPermaLink="false">urn:research:20261217:71cd52ea495d</guid>
-      <source url="https://arxiv.org/abs/2612.28775v1">arXiv</source>
-      <dc:creator>arXiv</dc:creator>
-      <description>&lt;p&gt;トルコのファクトチェック団体の活動内容と制度的実践を大規模計算分析で検証した研究論文。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; ファクトチェックの国際的実態を解明する学術研究&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; arXiv / 2026-12-17 14:24:01&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
-      <pubDate>Thu, 17 Dec 2026 14:24:01 GMT</pubDate>
-      <category>重要度4</category>
-    </item>
-    <item>
-      <title>[★4] (12/19 05:49) ハイチの偽情報、サルバドル軍派遣を機に急拡大</title>
-      <link>https://kaztaira.github.io/research-feed/go/81eaf763f846.html</link>
-      <guid isPermaLink="false">urn:research:20261218:81eaf763f846</guid>
-      <source url="https://www.bangkokpost.com/world/3375185/disinformation-in-haiti-spirals-in-wake-of-salvadoran-deployment">Bangkok Post</source>
-      <dc:creator>Bangkok Post</dc:creator>
-      <description>&lt;p&gt;エルサルバドル軍のハイチ派遣を契機に、同国で偽情報の拡散が急激に悪化していると報道。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 国際関係・安全保障と偽情報が交差する重要事例&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Bangkok Post / 2026-12-18 20:49:00&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 20:49:00 GMT</pubDate>
-      <category>重要度4</category>
-      <category>disinformation</category>
-    </item>
-    <item>
-      <title>[★4] (12/18 22:00) Anthropic、Claudeが生成した数千の生物学的「発見」の検証を科学者に依頼</title>
-      <link>https://kaztaira.github.io/research-feed/go/a76f35cf4431.html</link>
-      <guid isPermaLink="false">urn:research:20261218:a76f35cf4431</guid>
-      <source url="https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses">The Verge AI</source>
-      <dc:creator>The Verge AI</dc:creator>
-      <description>&lt;p&gt;AnthropicはClaudeエージェントが生成した「数万」の生物学的発見候補について、人間の科学者による実世界での検証を求めている。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AI科学研究の潮流を示す重要事例&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; The Verge AI / 2026-12-18 13:00:03&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 13:00:03 GMT</pubDate>
-      <category>重要度4</category>
-    </item>
-    <item>
-      <title>[★4] (12/19 00:33) AIが生成できない情報に誰が対価を払うのか</title>
-      <link>https://kaztaira.github.io/research-feed/go/c4fbfd9979ef.html</link>
-      <guid isPermaLink="false">urn:research:20261218:c4fbfd9979ef</guid>
-      <source url="https://www.niemanlab.org/2026/12/who-will-pay-for-the-information-ai-cannot-produce/">Nieman Lab</source>
-      <dc:creator>Nieman Lab</dc:creator>
-      <description>&lt;p&gt;AI検索エンジンやチャットボットが新たな情報源となる中、ジャーナリズムと生成AIの関係が矛盾を深めている。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AI時代のメディア経済の根本的課題&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Nieman Lab / 2026-12-18 15:33:12&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 15:33:12 GMT</pubDate>
-      <category>重要度4</category>
-    </item>
-    <item>
-      <title>[★4] (12/19 00:33) 偽が真で真が偽になりうる時代、ファクトチェッカーは進化せねばならない</title>
-      <link>https://kaztaira.github.io/research-feed/go/52e839448b3f.html</link>
-      <guid isPermaLink="false">urn:research:20261218:52e839448b3f</guid>
-      <source url="https://www.niemanlab.org/2026/12/when-fake-can-be-true-and-real-can-be-false-fact-checkers-must-evolve/">Nieman Lab</source>
-      <dc:creator>Nieman Lab</dc:creator>
-      <description>&lt;p&gt;20年間築いてきたファクトチェックの手法が、AI時代の情報環境変化に対応するための進化を迫られている。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 偽情報対策の方法論刷新を論じる重要記事&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Nieman Lab / 2026-12-18 15:33:40&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 15:33:40 GMT</pubDate>
-      <category>重要度4</category>
-    </item>
-    <item>
-      <title>[★4] (12/19 00:33) 2027年、若年層戦略が続々登場、しかし多くは失敗する可能性</title>
-      <link>https://kaztaira.github.io/research-feed/go/5cafd183f7f1.html</link>
-      <guid isPermaLink="false">urn:research:20261218:5cafd183f7f1</guid>
-      <source url="https://www.niemanlab.org/2026/12/2027-will-see-a-slew-of-young-audience-strategies-and-many-may-fail/">Nieman Lab</source>
-      <dc:creator>Nieman Lab</dc:creator>
-      <description>&lt;p&gt;ジャーナリズムが抱える問題のトリアージが困難な中、生成AIにより検索トラフィックが蒸発する時代の若年層戦略の課題。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; メディア業界の2027年展望を示す重要予測&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Nieman Lab / 2026-12-18 15:33:51&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 15:33:51 GMT</pubDate>
-      <category>重要度4</category>
-    </item>
-    <item>
-      <title>[★4] (12/19 00:32) 感情的サポートは自動化できない</title>
-      <link>https://kaztaira.github.io/research-feed/go/0598e1ed383a.html</link>
-      <guid isPermaLink="false">urn:research:20261218:0598e1ed383a</guid>
-      <source url="https://www.niemanlab.org/2026/12/we-cant-automate-emotional-support/">Nieman Lab</source>
-      <dc:creator>Nieman Lab</dc:creator>
-      <description>&lt;p&gt;2026年、企業はAI導入に1,770億ドルを投資したが、感情的サポートという領域は自動化の限界を露呈している。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AI自動化の限界と報道の価値を論じる&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Nieman Lab / 2026-12-18 15:32:57&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 15:32:57 GMT</pubDate>
-      <category>重要度4</category>
-    </item>
-    <item>
-      <title>[★4] (12/19 01:00) OpenAIがChatGPTにライブビデオチャット機能を追加</title>
-      <link>https://kaztaira.github.io/research-feed/go/036af853acab.html</link>
-      <guid isPermaLink="false">urn:research:20261218:036af853acab</guid>
-      <source url="https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/">TechCrunch</source>
-      <dc:creator>TechCrunch</dc:creator>
-      <description>&lt;p&gt;スマホカメラで周囲を映すとChatGPTが見えている内容に基づいて回答できる新機能。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AI利用形態を変える主要機能アップデート&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; TechCrunch / 2026-12-18 16:00:00&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
-      <category>重要度4</category>
-    </item>
-    <item>
-      <title>[★4] (12/18 20:55) 元祖AI安全性団体がOpenAI側につく</title>
-      <link>https://kaztaira.github.io/research-feed/go/63db33c9b787.html</link>
-      <guid isPermaLink="false">urn:research:20261218:63db33c9b787</guid>
-      <source url="https://www.politico.com/newsletters/decoded-by-politico/2026/12/18/the-og-ai-safety-group-siding-with-openai-01220243">Politico</source>
-      <dc:creator>Politico</dc:creator>
-      <description>&lt;p&gt;AI安全性のオリジナル団体がOpenAIを支持する立場を取ったことに関する分析報道。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AI安全性議論における勢力図の変化&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Politico / 2026-12-18 11:55:00&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 11:55:00 GMT</pubDate>
-      <category>重要度4</category>
-    </item>
-    <item>
-      <title>[★4] (12/19 05:48) Anthropic、AI開発ペース減速を求めるも、ウォール街は加速に賭ける</title>
-      <link>https://kaztaira.github.io/research-feed/go/0e0621b8ee3c.html</link>
-      <guid isPermaLink="false">urn:research:20261218:0e0621b8ee3c</guid>
-      <source url="https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/">TechCrunch</source>
-      <dc:creator>TechCrunch</dc:creator>
-      <description>&lt;p&gt;Anthropicや安全研究者、議員らが強力なAIモデルの開発ペース制限を求める一方、ウォール街はAnthropicに兆ドル規模の収益を見込んで加速に投資。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AI安全性と資本論理の対立、テック業界の潮流&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; TechCrunch / 2026-12-18 20:48:26&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 20:48:26 GMT</pubDate>
-      <category>重要度4</category>
-    </item>
-    <item>
-      <title>[★4] (12/19 03:35) 第5巡回区控訴裁、Media Matters寄付者名開示命令を覆す　X訴訟で</title>
-      <link>https://kaztaira.github.io/research-feed/go/2070e12e46af.html</link>
-      <guid isPermaLink="false">urn:research:20261218:2070e12e46af</guid>
-      <source url="https://mediagazer.com/261218/p7#a261218p7">Mediagazer</source>
-      <dc:creator>Mediagazer</dc:creator>
-      <description>&lt;p&gt;第5巡回区控訴裁がMedia MattersにX（旧Twitter）寄付者名開示を命じた下級審判決を覆す。2023年マスク氏の訴訟を巡る判決。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; マスク氏・メディア批判団体を巡る言論の自由の争点&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Mediagazer / 2026-12-18 18:35:00&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 18:35:00 GMT</pubDate>
-      <category>重要度4</category>
-    </item>
-    <item>
-      <title>[★4] (12/18 02:00) AIのプライバシーへの脅威、米上院が本格的に監視へ</title>
-      <link>https://kaztaira.github.io/research-feed/go/dfb9f64f72ec.html</link>
-      <guid isPermaLink="false">urn:research:20261217:dfb9f64f72ec</guid>
-      <source url="https://www.politico.com/news/2026/12/17/ai-threat-to-privacy-attracts-scrutiny-in-senate-01217202">Politico</source>
-      <dc:creator>Politico</dc:creator>
-      <description>&lt;p&gt;米上院がAIによる個人プライバシー侵害リスクへの監視を強化。規制議論が加速する可能性。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AI規制・市民社会への影響、立法動向として重要&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Politico / 2026-12-17 17:00:00&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
-      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
-      <category>重要度4</category>
-      <category>AI regulation</category>
-    </item>
-    <item>
-      <title>[★4] (12/18 14:00) Anthropic、AIチャットボットに「権利」を与えるべきか議論</title>
-      <link>https://kaztaira.github.io/research-feed/go/abe0cc5a55bf.html</link>
-      <guid isPermaLink="false">urn:research:20261218:abe0cc5a55bf</guid>
-      <source url="https://www.ft.com/content/162b3a6b-db18-4194-8e7f-29e41be50ebd?syn-25a6b1a6=1">Financial Times</source>
-      <dc:creator>Financial Times</dc:creator>
-      <description>&lt;p&gt;AnthropicがAIチャットボットの道徳的地位や「権利」付与の是非について社内外で議論を展開。AI倫理の新局面。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; AI倫理の最前線、社会的論争を呼ぶテーマ&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Financial Times / 2026-12-18 05:00:04&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 05:00:04 GMT</pubDate>
-      <category>重要度4</category>
-    </item>
-    <item>
-      <title>[★4] (12/17 22:46) 公共的なAIのための「公社」を作ろう</title>
-      <link>https://kaztaira.github.io/research-feed/go/2d468b4ace6f.html</link>
-      <guid isPermaLink="false">urn:research:20261217:2d468b4ace6f</guid>
-      <source url="https://www.niemanlab.org/2026/12/lets-build-a-corporation-for-public-spirited-ai/">Nieman Lab</source>
-      <dc:creator>Nieman Lab</dc:creator>
-      <description>&lt;p&gt;公共放送公社が消え、Google Zeroが迫り、放送も衰退する中、公共の利益のためのAI組織の必要性を提言。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; メディア崩壊とAI時代の公共性を問う論考&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Nieman Lab / 2026-12-17 13:46:23&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★★☆ (4/5)&lt;/p&gt;</description>
-      <pubDate>Thu, 17 Dec 2026 13:46:23 GMT</pubDate>
-      <category>重要度4</category>
-    </item>
-    <item>
-      <title>[★3] (12/18 20:15) パラグアイ：偽情報と選挙の公正性に関する対話</title>
-      <link>https://kaztaira.github.io/research-feed/go/e5bb5c1d6028.html</link>
-      <guid isPermaLink="false">urn:research:20261218:e5bb5c1d6028</guid>
-      <source url="https://www.idea.int/news/paraguay-dialogue-disinformation-and-electoral-integrity">International IDEA</source>
-      <dc:creator>International IDEA</dc:creator>
-      <description>&lt;p&gt;パラグアイで選挙の公正性と偽情報対策について国際機関主催の対話が開催されたことを報告。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 選挙と偽情報対策の国際的動向に関する情報&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; International IDEA / 2026-12-18 11:15:59&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★☆☆ (3/5)&lt;/p&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 11:15:59 GMT</pubDate>
-      <category>重要度3</category>
-      <category>disinformation</category>
-    </item>
-    <item>
-      <title>[★3] (12/17 16:13) #NigeriaDecides2027：選挙偽情報の10の罠と見分け方</title>
-      <link>https://kaztaira.github.io/research-feed/go/7bacf6cfa14f.html</link>
-      <guid isPermaLink="false">urn:research:20261217:7bacf6cfa14f</guid>
-      <source url="https://africacheck.org/fact-checks/blog/nigeriadecides2027-10-election-misinformation-traps-and-how-spot-them">Africa Check</source>
-      <dc:creator>Africa Check</dc:creator>
-      <description>&lt;p&gt;2027年ナイジェリア選挙に向け、拡散しうる偽情報の10の典型パターンと見分け方を解説するガイド。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; アフリカ最大国の選挙に向けたファクトチェック活動&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; Africa Check / 2026-12-17 07:13:30&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★☆☆ (3/5)&lt;/p&gt;</description>
-      <pubDate>Thu, 17 Dec 2026 07:13:30 GMT</pubDate>
-      <category>重要度3</category>
-      <category>disinformation</category>
-    </item>
-    <item>
-      <title>[★3] (12/19 03:07) 偽情報追跡：クリスマス映画に関する捏造記事</title>
-      <link>https://kaztaira.github.io/research-feed/go/45e354f59eaa.html</link>
-      <guid isPermaLink="false">urn:research:20261218:45e354f59eaa</guid>
-      <source url="https://www.nytco.com/press/tracking-misinformation-fabricated-article-about-christmas-movies/">The New York Times Company</source>
-      <dc:creator>The New York Times Company</dc:creator>
-      <description>&lt;p&gt;NYTが、同社名義で出された捏造記事（クリスマス映画に関するもの）について追跡・警告する声明を発表。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; 大手メディア名を騙る偽記事の事例、メディア環境に関連&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; The New York Times Company / 2026-12-18 18:07:14&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★☆☆ (3/5)&lt;/p&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 18:07:14 GMT</pubDate>
-      <category>重要度3</category>
-      <category>disinformation</category>
-    </item>
-    <item>
-      <title>[★3] (12/19 06:31) ウィスコンシン・ムスリム市民同盟が偽情報とイスラム恐怖症に対抗</title>
-      <link>https://kaztaira.github.io/research-feed/go/90b25d2429d0.html</link>
-      <guid isPermaLink="false">urn:research:20261218:90b25d2429d0</guid>
-      <source url="https://www.wuwm.com/wisconsin-muslim-civic-alliance-fights-misinformation-islamophobia">WUWM</source>
-      <dc:creator>WUWM</dc:creator>
-      <description>&lt;p&gt;ウィスコンシン州のムスリム市民同盟が、イスラム教徒に対する偽情報や差別的言説への対抗活動を展開。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;評価理由:&lt;/strong&gt; マイノリティに関する偽情報と市民社会の対抗活動&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;メディア:&lt;/strong&gt; WUWM / 2026-12-18 21:31:04&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;重要度:&lt;/strong&gt; ★★★☆☆ (3/5)&lt;/p&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 21:31:04 GMT</pubDate>
-      <category>重要度3</category>
-      <category>disinformation</category>
     </item>
   </channel>
 </rss>
